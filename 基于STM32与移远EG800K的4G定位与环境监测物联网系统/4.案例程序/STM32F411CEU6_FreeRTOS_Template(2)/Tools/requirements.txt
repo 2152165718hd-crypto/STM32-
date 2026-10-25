@@ -1,0 +1,4 @@
+unicorn==2.1.4
+pyelftools==0.33
+pyserial==3.5
+Pillow>=10

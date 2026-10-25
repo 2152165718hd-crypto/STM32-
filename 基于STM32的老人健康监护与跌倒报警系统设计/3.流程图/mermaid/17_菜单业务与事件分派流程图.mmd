@@ -1,0 +1,12 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["菜单业务与按键处理"]) --> H["缓存有效指标<br/>维护跌倒报警覆盖页"]
+    H --> K{"按键有效？"}
+    K -->|否| E(["返回主循环"])
+    K -->|是| M{"当前导航模式"}
+    M -->|菜单| A[["菜单导航及项目操作"]]
+    M -->|编辑| B[["阈值数值编辑"]]
+    M -->|页面 / 覆盖页| C["页面回调处理<br/>覆盖页 BACK 清除跌倒报警"]
+    A --> E
+    B --> E
+    C --> E

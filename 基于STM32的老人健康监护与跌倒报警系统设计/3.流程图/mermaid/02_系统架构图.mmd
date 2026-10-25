@@ -1,0 +1,11 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    H["MAX30102<br/>心率与血氧"] -->|软件 I2C| MCU["STM32F103C8T6<br/>采集、检测、菜单与通信"]
+    I["MPU6050<br/>运动与姿态"] -->|软件 I2C| MCU
+    G["GPS 模块<br/>位置与时间"] -->|USART3| MCU
+    K["四个按键<br/>导航与清警"] -->|GPIO / TIM3| MCU
+    MCU -->|硬件 I2C1| O["OLED 显示"]
+    MCU -->|GPIO| A["蜂鸣器与 LED"]
+    MCU <-->|USART1| E["ESP-01S"]
+    E <-->|WiFi / TCP| C["OneNet<br/>MQTT 云接口"]
+    C <--> P["手机 APP<br/>远程监护"]

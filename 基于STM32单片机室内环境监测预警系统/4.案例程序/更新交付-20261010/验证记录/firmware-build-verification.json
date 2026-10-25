@@ -1,0 +1,24 @@
+[
+  {
+    "target": "Release",
+    "features": {
+      "APP_CLOUD_ENABLE": 1,
+      "MF_CUSTOM_ONLY": 1
+    },
+    "rom_bytes": 52876,
+    "ram_bytes": 15320,
+    "rom_limit": 61440,
+    "ram_limit": 18432,
+    "stack_bytes": 2048,
+    "rom_free_bytes": 12660,
+    "ram_free_bytes": 5160,
+    "config_sha256": "d72ea9548724caf84dc113a3494963dfec1e913f42a4f141f50eba3b949c309e",
+    "heap_linked": false,
+    "bin_bytes": 52876,
+    "sha256": "d4ce571f25148f1c27a30dded5392bee441f67e13a4b13a87c30a74bd46f253a",
+    "driver_test_mode_removed": true,
+    "architecture_checked": true,
+    "usb_console_removed": true,
+    "cloud_linked": true
+  }
+]

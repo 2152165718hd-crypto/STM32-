@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-10",
+  "serial": "emulator-5580",
+  "avd": "EnvironmentMonitor_QA_API34",
+  "before": {
+    "version_code": 1,
+    "version_name": "1.0.0"
+  },
+  "before_product": "4d85hcd3Fl",
+  "after": {
+    "version_code": 2,
+    "version_name": "1.0.1"
+  },
+  "product_id": "e12w4fcPwE",
+  "device_name": "don1ng",
+  "same_signature_upgrade": "PASS",
+  "upgrade_replaces_old_profile_without_import": "PASS",
+  "cold_restart_retains_new_profile": "PASS",
+  "fresh_start_without_import": "PASS",
+  "real_cloud_state": "offline, no reported values yet",
+  "hardware_flashing": "not performed"
+}

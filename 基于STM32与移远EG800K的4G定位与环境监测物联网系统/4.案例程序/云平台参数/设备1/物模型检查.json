@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-10-07T22:31:21.106357+08:00",
+  "product_id": "j9W6LuP3qF",
+  "source_url": "https://open.iot.10086.cn/console/product/j9W6LuP3qF/model",
+  "source": "Chrome full model viewer; selected all and copied JSON",
+  "properties": 17,
+  "events": 0,
+  "services": 0,
+  "all_property_definitions_exact_match": true,
+  "nested_types_ranges_access_modes_checked": true,
+  "schema_sha256": "235bdd9b532343181e8a94874504690e6bb5e8cb4979bcb4f52326560308d6b0",
+  "import_errors": []
+}

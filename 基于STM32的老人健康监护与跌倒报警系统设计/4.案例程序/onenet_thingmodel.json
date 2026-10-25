@@ -1,0 +1,190 @@
+{
+  "properties": [
+    {
+      "identifier": "heart_rate",
+      "name": "心率",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "MAX30102 realtime heart rate",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "250",
+          "unit": "bpm",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "spo2",
+      "name": "血氧",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "MAX30102 blood oxygen saturation",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "100",
+          "unit": "%",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "step_count",
+      "name": "步数",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "MPU6050 pedometer step count",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "100000",
+          "unit": "步",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "fall_alarm",
+      "name": "跌倒报警",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "Fall alarm latch, true until KEY_BACK clear",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "报警",
+          "false": "正常"
+        }
+      }
+    },
+    {
+      "identifier": "longitude",
+      "name": "经度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "GPS/Beidou longitude in decimal degrees",
+      "dataType": {
+        "type": "string",
+        "specs": {
+          "length": "16"
+        }
+      }
+    },
+    {
+      "identifier": "latitude",
+      "name": "纬度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "GPS/Beidou latitude in decimal degrees",
+      "dataType": {
+        "type": "string",
+        "specs": {
+          "length": "16"
+        }
+      }
+    },
+    {
+      "identifier": "gps_valid",
+      "name": "GPS定位有效",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "True only when the device currently has a fresh satellite fix",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "当前定位有效",
+          "false": "无当前定位"
+        }
+      }
+    },
+    {
+      "identifier": "hr_max",
+      "name": "心率上限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "Heart rate alarm upper limit, local OLED and cloud writable",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "80",
+          "max": "180",
+          "unit": "bpm",
+          "step": "5"
+        }
+      }
+    },
+    {
+      "identifier": "spo2_min",
+      "name": "血氧下限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "SpO2 alarm lower limit, local OLED and cloud writable",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "80",
+          "max": "99",
+          "unit": "%",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "report_seq",
+      "name": "数据报告序号",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "Monotonic snapshot sequence; retries reuse the same value",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "2147483647",
+          "unit": "",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "alarm_seq",
+      "name": "告警状态序号",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "Increments whenever the alarm bitmap changes",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "2147483647",
+          "unit": "",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "alarm_flags",
+      "name": "告警状态位图",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "Bit 0 fall, bit 1 high heart rate, bit 2 low SpO2",
+      "dataType": {
+        "type": "bitMap",
+        "specs": {
+          "length": 3,
+          "define": [
+            { "bit": 0, "0": "未跌倒", "1": "跌倒报警" },
+            { "bit": 1, "0": "心率正常", "1": "心率过高" },
+            { "bit": 2, "0": "血氧正常", "1": "血氧过低" }
+          ]
+        }
+      }
+    }
+  ],
+  "events": [],
+  "services": []
+}

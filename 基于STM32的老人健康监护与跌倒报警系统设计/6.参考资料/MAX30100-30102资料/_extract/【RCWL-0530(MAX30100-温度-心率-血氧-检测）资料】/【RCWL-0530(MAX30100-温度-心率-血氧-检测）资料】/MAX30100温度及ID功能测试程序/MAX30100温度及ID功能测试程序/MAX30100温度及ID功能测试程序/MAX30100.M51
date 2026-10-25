@@ -1,0 +1,535 @@
+BL51 BANKED LINKER/LOCATER V4.23                                                        07/08/2017  07:04:31  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V4.23, INVOKED BY:
+C:\KEIL\C51\BIN\BL51.EXE MAX30100.obj TO MAX30100 RAMSIZE (256)
+
+
+MEMORY MODEL: SMALL WITH FLOATING POINT ARITHMETIC
+
+
+INPUT MODULES INCLUDED:
+  MAX30100.obj (MAX30100)
+  C:\KEIL\C51\LIB\C51FPS.LIB (?C?FPADD)
+  C:\KEIL\C51\LIB\C51FPS.LIB (?C?FPMUL)
+  C:\KEIL\C51\LIB\C51FPS.LIB (?C?FCAST)
+  C:\KEIL\C51\LIB\C51FPS.LIB (PRINTF)
+  C:\KEIL\C51\LIB\C51FPS.LIB (?C?FPGETOPN)
+  C:\KEIL\C51\LIB\C51FPS.LIB (?C?FPROUND)
+  C:\KEIL\C51\LIB\C51FPS.LIB (?C?FPCONVERT)
+  C:\KEIL\C51\LIB\C51FPS.LIB (?C?FPDIV)
+  C:\KEIL\C51\LIB\C51FPS.LIB (?C?FTNPWR)
+  C:\KEIL\C51\LIB\C51S.LIB (?C_STARTUP)
+  C:\KEIL\C51\LIB\C51S.LIB (?C?CLDPTR)
+  C:\KEIL\C51\LIB\C51S.LIB (?C?CLDOPTR)
+  C:\KEIL\C51\LIB\C51S.LIB (?C?CSTPTR)
+  C:\KEIL\C51\LIB\C51S.LIB (?C?LNEG)
+  C:\KEIL\C51\LIB\C51S.LIB (?C?PLDIIDATA)
+  C:\KEIL\C51\LIB\C51S.LIB (?C?CCASE)
+  C:\KEIL\C51\LIB\C51S.LIB (PUTCHAR)
+
+
+LINK MAP OF MODULE:  MAX30100 (MAX30100)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     0002H     UNIT         ?DT?MAX30100
+                    000AH     0016H                  *** GAP ***
+            BIT     0020H.0   0001H.1   UNIT         _BIT_GROUP_
+            BIT     0021H.1   0000H.1   UNIT         ?BI?MAX30100
+                    0021H.2   0000H.6                *** GAP ***
+            DATA    0022H     0028H     UNIT         _DATA_GROUP_
+            IDATA   004AH     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+            CODE    0003H     0564H     UNIT         ?C?LIB_CODE
+            CODE    0567H     046FH     UNIT         ?PR?PRINTF?PRINTF
+            CODE    09D6H     00D8H     UNIT         ?PR?MAIN?MAX30100
+            CODE    0AAEH     0039H     UNIT         ?PR?_IIC_SENDBYTE?MAX30100
+            CODE    0AE7H     0036H     UNIT         ?CO?MAX30100
+            CODE    0B1DH     0033H     UNIT         ?PR?_RD_MAX30100_ONE_DATA?MAX30100
+            CODE    0B50H     0032H     UNIT         ?PR?IIC_RCVBYTE_NACK?MAX30100
+            CODE    0B82H     0032H     UNIT         ?PR?IIC_RCVBYTE_ACK?MAX30100
+            CODE    0BB4H     0027H     UNIT         ?PR?PUTCHAR?PUTCHAR
+            CODE    0BDBH     0022H     UNIT         ?PR?_WR_MAX30100_ONE_DATA?MAX30100
+            CODE    0BFDH     001AH     UNIT         ?PR?_DELAYMS?MAX30100
+            CODE    0C17H     0011H     UNIT         ?PR?IIC_START?MAX30100
+BL51 BANKED LINKER/LOCATER V4.23                                                      07/08/2017  07:04:31  PAGE 2
+
+
+            CODE    0C28H     0011H     UNIT         ?PR?IIC_STOP?MAX30100
+            CODE    0C39H     000CH     UNIT         ?C_C51STARTUP
+
+
+
+OVERLAY MAP OF MODULE:   MAX30100 (MAX30100)
+
+
+SEGMENT                                       BIT_GROUP          DATA_GROUP 
+  +--> CALLED SEGMENT                      START    LENGTH     START    LENGTH
+------------------------------------------------------------------------------
+?C_C51STARTUP                              -----    -----      -----    -----
+  +--> ?PR?MAIN?MAX30100
+
+?PR?MAIN?MAX30100                          -----    -----      0022H    000CH
+  +--> ?PR?_WR_MAX30100_ONE_DATA?MAX30100
+  +--> ?PR?_RD_MAX30100_ONE_DATA?MAX30100
+  +--> ?CO?MAX30100
+  +--> ?PR?PRINTF?PRINTF
+  +--> ?PR?_DELAYMS?MAX30100
+
+?PR?_WR_MAX30100_ONE_DATA?MAX30100         -----    -----      -----    -----
+  +--> ?PR?IIC_START?MAX30100
+  +--> ?PR?_IIC_SENDBYTE?MAX30100
+  +--> ?PR?IIC_STOP?MAX30100
+
+?PR?_RD_MAX30100_ONE_DATA?MAX30100         -----    -----      -----    -----
+  +--> ?PR?IIC_START?MAX30100
+  +--> ?PR?_IIC_SENDBYTE?MAX30100
+  +--> ?PR?IIC_RCVBYTE_NACK?MAX30100
+  +--> ?PR?IIC_STOP?MAX30100
+
+?PR?PRINTF?PRINTF                          0020H.0  0001H.1    002EH    001CH
+  +--> ?PR?PUTCHAR?PUTCHAR
+
+
+
+SYMBOL TABLE OF MODULE:  MAX30100 (MAX30100)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        MAX30100
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0090H         PUBLIC        P1
+  D:00B0H         PUBLIC        P3
+  B:00B0H.4       PUBLIC        T0
+  B:00D0H.6       PUBLIC        AC
+  B:00B0H.5       PUBLIC        T1
+  B:0021H.1       PUBLIC        IIC_ACK
+  B:0090H.0       PUBLIC        T2
+  B:00A8H.7       PUBLIC        EA
+  C:0BE3H         PUBLIC        _wr_max30100_one_data
+  D:00A8H         PUBLIC        IE
+  B:00B0H.7       PUBLIC        IIC_SDA
+  B:00C8H.6       PUBLIC        EXF2
+  B:00B0H.7       PUBLIC        RD
+BL51 BANKED LINKER/LOCATER V4.23                                                      07/08/2017  07:04:31  PAGE 3
+
+
+  B:00A8H.4       PUBLIC        ES
+  B:00B0H.5       PUBLIC        IIC_SCL
+  D:00B8H         PUBLIC        IP
+  C:0B50H         PUBLIC        iic_rcvbyte_nack
+  B:0098H.0       PUBLIC        RI
+  B:00B0H.2       PUBLIC        INT0
+  B:00D0H.7       PUBLIC        CY
+  B:0098H.1       PUBLIC        TI
+  B:00B0H.3       PUBLIC        INT1
+  B:00B8H.4       PUBLIC        PS
+  B:0090H.1       PUBLIC        T2EX
+  B:00D0H.2       PUBLIC        OV
+  C:09D6H         PUBLIC        main
+  B:00C8H.1       PUBLIC        C_T2
+  B:00B0H.6       PUBLIC        WR
+  C:0B82H         PUBLIC        iic_rcvbyte_ack
+  B:00C8H.5       PUBLIC        RCLK
+  B:00C8H.4       PUBLIC        TCLK
+  D:0098H         PUBLIC        SCON
+  D:0089H         PUBLIC        TMOD
+  D:0088H         PUBLIC        TCON
+  D:0008H         PUBLIC        rda
+  B:0088H.1       PUBLIC        IE0
+  B:0088H.3       PUBLIC        IE1
+  B:00C8H.0       PUBLIC        CP_RL2
+  C:0C17H         PUBLIC        iic_start
+  B:00A8H.1       PUBLIC        ET0
+  B:00A8H.3       PUBLIC        ET1
+  B:0088H.5       PUBLIC        TF0
+  B:00A8H.5       PUBLIC        ET2
+  B:0088H.7       PUBLIC        TF1
+  B:00C8H.7       PUBLIC        TF2
+  B:0098H.2       PUBLIC        RB8
+  B:00A8H.0       PUBLIC        EX0
+  B:0088H.0       PUBLIC        IT0
+  D:008DH         PUBLIC        TH1
+  B:0098H.3       PUBLIC        TB8
+  B:00A8H.2       PUBLIC        EX1
+  B:0088H.2       PUBLIC        IT1
+  B:00D0H.0       PUBLIC        P
+  B:0098H.7       PUBLIC        SM0
+  B:0098H.6       PUBLIC        SM1
+  D:008BH         PUBLIC        TL1
+  B:0098H.5       PUBLIC        SM2
+  C:0BFDH         PUBLIC        _delayms
+  B:00B8H.1       PUBLIC        PT0
+  B:00B8H.3       PUBLIC        PT1
+  B:00D0H.3       PUBLIC        RS0
+  B:00B8H.5       PUBLIC        PT2
+  B:0088H.4       PUBLIC        TR0
+  B:00D0H.4       PUBLIC        RS1
+  B:0088H.6       PUBLIC        TR1
+  B:00C8H.2       PUBLIC        TR2
+  B:00B8H.0       PUBLIC        PX0
+  B:00B8H.2       PUBLIC        PX1
+  C:0AAEH         PUBLIC        _iic_sendbyte
+  C:0C28H         PUBLIC        iic_stop
+BL51 BANKED LINKER/LOCATER V4.23                                                      07/08/2017  07:04:31  PAGE 4
+
+
+  B:00C8H.3       PUBLIC        EXEN2
+  B:0098H.4       PUBLIC        REN
+  D:00C8H         PUBLIC        T2CON
+  B:00B0H.0       PUBLIC        RXD
+  B:00B0H.1       PUBLIC        TXD
+  C:0B23H         PUBLIC        _rd_max30100_one_data
+  B:00D0H.5       PUBLIC        F0
+  D:00D0H         PUBLIC        PSW
+  -------         PROC          _DELAYMS
+  D:0006H         SYMBOL        ms
+  -------         DO            
+  D:0004H         SYMBOL        i
+  D:0005H         SYMBOL        j
+  -------         ENDDO         
+  C:0BFDH         LINE#         31
+  C:0BFDH         LINE#         32
+  C:0BFDH         LINE#         33
+  C:0BFFH         LINE#         34
+  C:0C03H         LINE#         35
+  C:0C03H         LINE#         36
+  C:0C07H         LINE#         37
+  C:0C07H         LINE#         38
+  C:0C09H         LINE#         39
+  C:0C0FH         LINE#         40
+  C:0C0FH         LINE#         41
+  C:0C16H         LINE#         42
+  -------         ENDPROC       _DELAYMS
+  -------         PROC          IIC_START
+  C:0C17H         LINE#         49
+  C:0C17H         LINE#         50
+  C:0C17H         LINE#         51
+  C:0C19H         LINE#         52
+  C:0C1AH         LINE#         53
+  C:0C1BH         LINE#         54
+  C:0C1DH         LINE#         55
+  C:0C1EH         LINE#         56
+  C:0C1FH         LINE#         57
+  C:0C21H         LINE#         58
+  C:0C22H         LINE#         59
+  C:0C23H         LINE#         60
+  C:0C25H         LINE#         61
+  C:0C26H         LINE#         62
+  C:0C27H         LINE#         63
+  -------         ENDPROC       IIC_START
+  -------         PROC          IIC_STOP
+  C:0C28H         LINE#         71
+  C:0C28H         LINE#         72
+  C:0C28H         LINE#         73
+  C:0C2AH         LINE#         74
+  C:0C2BH         LINE#         75
+  C:0C2CH         LINE#         76
+  C:0C2EH         LINE#         77
+  C:0C2FH         LINE#         78
+  C:0C30H         LINE#         79
+  C:0C32H         LINE#         80
+  C:0C33H         LINE#         81
+  C:0C34H         LINE#         82
+BL51 BANKED LINKER/LOCATER V4.23                                                      07/08/2017  07:04:31  PAGE 5
+
+
+  C:0C36H         LINE#         83
+  C:0C37H         LINE#         84
+  C:0C38H         LINE#         85
+  -------         ENDPROC       IIC_STOP
+  -------         PROC          _IIC_SENDBYTE
+  D:0007H         SYMBOL        c
+  -------         DO            
+  D:0006H         SYMBOL        bitcnt
+  -------         ENDDO         
+  C:0AAEH         LINE#         90
+  C:0AAEH         LINE#         91
+  C:0AAEH         LINE#         93
+  C:0AB0H         LINE#         94
+  C:0AB0H         LINE#         95
+  C:0ABDH         LINE#         96
+  C:0AC1H         LINE#         98
+  C:0AC3H         LINE#         99
+  C:0AC4H         LINE#         100
+  C:0AC5H         LINE#         101
+  C:0AC7H         LINE#         102
+  C:0AC8H         LINE#         103
+  C:0AC9H         LINE#         104
+  C:0ACBH         LINE#         105
+  C:0ACFH         LINE#         106
+  C:0AD0H         LINE#         107
+  C:0AD1H         LINE#         108
+  C:0AD3H         LINE#         109
+  C:0AD4H         LINE#         110
+  C:0AD5H         LINE#         111
+  C:0AD7H         LINE#         112
+  C:0AD8H         LINE#         113
+  C:0AD9H         LINE#         114
+  C:0ADCH         LINE#         115
+  C:0AE0H         LINE#         117
+  C:0AE2H         LINE#         118
+  C:0AE4H         LINE#         119
+  C:0AE5H         LINE#         120
+  C:0AE6H         LINE#         121
+  -------         ENDPROC       _IIC_SENDBYTE
+  -------         PROC          IIC_RCVBYTE_NACK
+  -------         DO            
+  D:0007H         SYMBOL        retc
+  D:0006H         SYMBOL        bitcnt
+  -------         ENDDO         
+  C:0B50H         LINE#         126
+  C:0B50H         LINE#         127
+  C:0B50H         LINE#         130
+  C:0B52H         LINE#         131
+  C:0B54H         LINE#         132
+  C:0B55H         LINE#         133
+  C:0B55H         LINE#         134
+  C:0B56H         LINE#         135
+  C:0B57H         LINE#         136
+  C:0B59H         LINE#         137
+  C:0B5AH         LINE#         138
+  C:0B5BH         LINE#         139
+  C:0B5DH         LINE#         140
+BL51 BANKED LINKER/LOCATER V4.23                                                      07/08/2017  07:04:31  PAGE 6
+
+
+  C:0B5EH         LINE#         141
+  C:0B5FH         LINE#         142
+  C:0B63H         LINE#         143
+  C:0B66H         LINE#         144
+  C:0B67H         LINE#         145
+  C:0B68H         LINE#         146
+  C:0B69H         LINE#         147
+  C:0B6DH         LINE#         149
+  C:0B6EH         LINE#         150
+  C:0B6FH         LINE#         151
+  C:0B71H         LINE#         152
+  C:0B72H         LINE#         153
+  C:0B73H         LINE#         154
+  C:0B75H         LINE#         155
+  C:0B76H         LINE#         156
+  C:0B77H         LINE#         157
+  C:0B79H         LINE#         158
+  C:0B7AH         LINE#         159
+  C:0B7BH         LINE#         160
+  C:0B7DH         LINE#         161
+  C:0B7EH         LINE#         162
+  C:0B7FH         LINE#         163
+  C:0B81H         LINE#         164
+  -------         ENDPROC       IIC_RCVBYTE_NACK
+  -------         PROC          IIC_RCVBYTE_ACK
+  -------         DO            
+  D:0007H         SYMBOL        retc
+  D:0006H         SYMBOL        bitcnt
+  -------         ENDDO         
+  C:0B82H         LINE#         169
+  C:0B82H         LINE#         170
+  C:0B82H         LINE#         173
+  C:0B84H         LINE#         174
+  C:0B86H         LINE#         175
+  C:0B87H         LINE#         176
+  C:0B87H         LINE#         177
+  C:0B88H         LINE#         178
+  C:0B89H         LINE#         179
+  C:0B8BH         LINE#         180
+  C:0B8CH         LINE#         181
+  C:0B8DH         LINE#         182
+  C:0B8FH         LINE#         183
+  C:0B90H         LINE#         184
+  C:0B91H         LINE#         185
+  C:0B95H         LINE#         186
+  C:0B98H         LINE#         187
+  C:0B99H         LINE#         188
+  C:0B9AH         LINE#         189
+  C:0B9BH         LINE#         190
+  C:0B9FH         LINE#         192
+  C:0BA0H         LINE#         193
+  C:0BA1H         LINE#         194
+  C:0BA3H         LINE#         195
+  C:0BA4H         LINE#         196
+  C:0BA5H         LINE#         197
+  C:0BA7H         LINE#         198
+  C:0BA8H         LINE#         199
+BL51 BANKED LINKER/LOCATER V4.23                                                      07/08/2017  07:04:31  PAGE 7
+
+
+  C:0BA9H         LINE#         200
+  C:0BABH         LINE#         201
+  C:0BACH         LINE#         202
+  C:0BADH         LINE#         203
+  C:0BAFH         LINE#         204
+  C:0BB0H         LINE#         205
+  C:0BB1H         LINE#         206
+  C:0BB3H         LINE#         207
+  -------         ENDPROC       IIC_RCVBYTE_ACK
+  C:0BDDH         SYMBOL        L?0039
+  -------         PROC          L?0038
+  -------         ENDPROC       L?0038
+  C:0BDDH         SYMBOL        L?0039
+  -------         PROC          _WR_MAX30100_ONE_DATA
+  D:0006H         SYMBOL        address
+  D:0004H         SYMBOL        saddress
+  D:0002H         SYMBOL        w_data
+  C:0BE3H         LINE#         215
+  C:0BE3H         LINE#         216
+  C:0BE3H         LINE#         217
+  C:0BE4H         LINE#         218
+  C:0BE7H         LINE#         219
+  C:0BE8H         LINE#         220
+  C:0BEBH         LINE#         221
+  C:0BECH         LINE#         222
+  C:0BF1H         LINE#         223
+  C:0BF2H         LINE#         224
+  C:0BF7H         LINE#         225
+  C:0BF8H         LINE#         226
+  C:0BFBH         LINE#         227
+  C:0BFCH         LINE#         228
+  -------         ENDPROC       _WR_MAX30100_ONE_DATA
+  C:0B1FH         SYMBOL        L?0041
+  -------         PROC          L?0040
+  -------         ENDPROC       L?0040
+  C:0B1FH         SYMBOL        L?0041
+  -------         PROC          _RD_MAX30100_ONE_DATA
+  D:0002H         SYMBOL        address
+  D:0004H         SYMBOL        saddress
+  C:0B23H         LINE#         236
+  C:0B27H         LINE#         237
+  C:0B27H         LINE#         238
+  C:0B2AH         LINE#         239
+  C:0B2BH         LINE#         240
+  C:0B2EH         LINE#         241
+  C:0B2FH         LINE#         242
+  C:0B34H         LINE#         243
+  C:0B35H         LINE#         244
+  C:0B3AH         LINE#         245
+  C:0B3BH         LINE#         246
+  C:0B3EH         LINE#         247
+  C:0B3FH         LINE#         248
+  C:0B44H         LINE#         249
+  C:0B45H         LINE#         250
+  C:0B4CH         LINE#         251
+  C:0B4DH         LINE#         252
+  -------         ENDPROC       _RD_MAX30100_ONE_DATA
+BL51 BANKED LINKER/LOCATER V4.23                                                      07/08/2017  07:04:31  PAGE 8
+
+
+  -------         PROC          MAIN
+  -------         DO            
+  D:0022H         SYMBOL        temp
+  D:0026H         SYMBOL        temp1
+  D:002AH         SYMBOL        temp2
+  -------         ENDDO         
+  C:09D6H         LINE#         258
+  C:09D6H         LINE#         259
+  C:09D6H         LINE#         264
+  C:09D9H         LINE#         265
+  C:09DCH         LINE#         266
+  C:09DFH         LINE#         267
+  C:09E2H         LINE#         268
+  C:09E4H         LINE#         269
+  C:09E6H         LINE#         272
+  C:09E6H         LINE#         273
+  C:09E6H         LINE#         275
+  C:09EDH         LINE#         277
+  C:09F2H         LINE#         278
+  C:0A01H         LINE#         280
+  C:0A08H         LINE#         281
+  C:0A0FH         LINE#         283
+  C:0A16H         LINE#         284
+  C:0A1DH         LINE#         285
+  C:0A22H         LINE#         286
+  C:0A31H         LINE#         287
+  C:0A41H         LINE#         288
+  C:0A46H         LINE#         289
+  C:0A55H         LINE#         290
+  C:0A65H         LINE#         291
+  C:0A8AH         LINE#         292
+  C:0A9BH         LINE#         293
+  C:0AA2H         LINE#         294
+  C:0AABH         LINE#         295
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        MAX30100
+
+  -------         MODULE        ?C?FPADD
+  C:000AH         PUBLIC        ?C?FPADD
+  C:0006H         PUBLIC        ?C?FPSUB
+  -------         ENDMOD        ?C?FPADD
+
+  -------         MODULE        ?C?FPMUL
+  C:00FBH         PUBLIC        ?C?FPMUL
+  -------         ENDMOD        ?C?FPMUL
+
+  -------         MODULE        ?C?FCAST
+  C:020BH         PUBLIC        ?C?FCASTC
+  C:0206H         PUBLIC        ?C?FCASTI
+  C:0201H         PUBLIC        ?C?FCASTL
+  -------         ENDMOD        ?C?FCAST
+
+  -------         MODULE        PRINTF
+  D:002EH         PUBLIC        ?_PRINTF?BYTE
+  D:002EH         PUBLIC        ?_SPRINTF?BYTE
+  C:05C9H         PUBLIC        _PRINTF
+  C:05C3H         PUBLIC        _SPRINTF
+BL51 BANKED LINKER/LOCATER V4.23                                                      07/08/2017  07:04:31  PAGE 9
+
+
+  -------         ENDMOD        PRINTF
+
+  -------         MODULE        ?C?FPROUND
+  C:0289H         PUBLIC        ?C?FPROUND
+  -------         ENDMOD        ?C?FPROUND
+
+  -------         MODULE        ?C?FPCONVERT
+  C:02B8H         PUBLIC        ?C?FPCONVERT
+  -------         ENDMOD        ?C?FPCONVERT
+
+  -------         MODULE        ?C?FPDIV
+  C:03BEH         PUBLIC        ?C?FPDIV
+  -------         ENDMOD        ?C?FPDIV
+
+  -------         MODULE        ?C?FTNPWR
+  C:048BH         PUBLIC        ?C?FTNPWR
+  -------         ENDMOD        ?C?FTNPWR
+
+  -------         MODULE        ?C?CLDPTR
+  C:04CBH         PUBLIC        ?C?CLDPTR
+  -------         ENDMOD        ?C?CLDPTR
+
+  -------         MODULE        ?C?CLDOPTR
+  C:04E4H         PUBLIC        ?C?CLDOPTR
+  -------         ENDMOD        ?C?CLDOPTR
+
+  -------         MODULE        ?C?CSTPTR
+  C:0511H         PUBLIC        ?C?CSTPTR
+  -------         ENDMOD        ?C?CSTPTR
+
+  -------         MODULE        ?C?LNEG
+  C:0523H         PUBLIC        ?C?LNEG
+  -------         ENDMOD        ?C?LNEG
+
+  -------         MODULE        ?C?PLDIIDATA
+  C:0531H         PUBLIC        ?C?PLDIIDATA
+  -------         ENDMOD        ?C?PLDIIDATA
+
+  -------         MODULE        ?C?CCASE
+  C:0541H         PUBLIC        ?C?CCASE
+  -------         ENDMOD        ?C?CCASE
+
+  -------         MODULE        PUTCHAR
+  C:0BB4H         PUBLIC        _PUTCHAR
+  -------         ENDMOD        PUTCHAR
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?IIC_RCVBYTE_ACK?MAX30100
+
+Program Size: data=52.2 xdata=0 code=3141
+LINK/LOCATE RUN COMPLETE.  1 WARNING(S),  0 ERROR(S)

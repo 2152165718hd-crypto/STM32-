@@ -1,0 +1,12 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    I(["初始化"]) --> A["正常监测"]
+    A -->|a ＜ 0.60 g| F["失重候选<br/>记录 tF"]
+    F -->|a ≥ 2.80 g 且 tF ≤ 400 ms| P["冲击后等待<br/>记录 tI"]
+    F -->|tF ＞ 400 ms| A
+    P -->|tI ≥ 200 ms 且 θ ≥ 60°| T["倒地姿态确认<br/>记录 tP"]
+    P -->|tI ≥ 200 ms 且 θ ＜ 60°| A
+    T -->|θ ＜ 45°| A
+    T -->|静止且 tP ≥ 2500 ms| L["锁存跌倒报警"]
+    T -->|非静止则重置 tP| T
+    L -->|现场按 BACK 清警| A

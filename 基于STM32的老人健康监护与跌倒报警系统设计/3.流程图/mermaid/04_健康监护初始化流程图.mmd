@@ -1,0 +1,8 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入初始化"]) --> D["清空健康快照<br/>设定默认阈值和显示占位符"]
+    D --> I["初始化 MPU6050、MAX30102<br/>记录传感器就绪状态"]
+    I --> G["初始化 GPS、跌倒检测<br/>计步和报警模块"]
+    G --> T["设置各任务时间戳<br/>清空报警与上报序号"]
+    T --> C["清空待确认状态<br/>标记首包为关键上报"]
+    C --> E(["返回"])

@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-10-07T14:22:18.389351+00:00",
+  "read_only": true,
+  "checks": [
+    {
+      "endpoint": "/thingmodel/query-device-property",
+      "identifier": null,
+      "code": 0,
+      "property_count": 17,
+      "properties_with_data": 0
+    },
+    {
+      "endpoint": "/device/detail",
+      "identifier": null,
+      "code": 0,
+      "platform_status": 0
+    },
+    {
+      "endpoint": "/thingmodel/query-device-property-history",
+      "identifier": "temperature",
+      "code": 0,
+      "record_count": 0
+    },
+    {
+      "endpoint": "/thingmodel/query-device-property-history",
+      "identifier": "humidity",
+      "code": 0,
+      "record_count": 0
+    },
+    {
+      "endpoint": "/thingmodel/query-device-property-history",
+      "identifier": "altitude",
+      "code": 0,
+      "record_count": 0
+    },
+    {
+      "endpoint": "/thingmodel/query-device-property-history",
+      "identifier": "speed",
+      "code": 0,
+      "record_count": 0
+    }
+  ]
+}

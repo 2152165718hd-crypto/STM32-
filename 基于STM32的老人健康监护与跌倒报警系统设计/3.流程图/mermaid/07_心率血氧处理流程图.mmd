@@ -1,0 +1,10 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入心率血氧处理"]) --> R{"传感器就绪？"}
+    R -->|否| B["到重试时间则重新初始化"]
+    B --> E(["返回"])
+    R -->|是| F["读取 FIFO 数据量<br/>最多读取 16 组样本"]
+    F --> P["逐样本判定手指状态<br/>保留有效样本并检测心搏"]
+    P --> O["有手指且满 1 s<br/>则尝试更新血氧"]
+    O --> T["处理心搏、手指与采样超时<br/>清除失效值或置为未就绪"]
+    T --> E

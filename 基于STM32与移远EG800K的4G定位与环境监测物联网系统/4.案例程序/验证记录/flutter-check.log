@@ -1,0 +1,182 @@
+
+
+┌─────────────────────────────────────────────────────────┐
+│ A new version of Flutter is available!                  │
+│                                                         │
+│ To update to the latest version, run "flutter upgrade". │
+└─────────────────────────────────────────────────────────┘
+Resolving dependencies...
+Downloading packages...
+  clock 1.1.2 (1.1.3 available)
+  code_assets 1.2.1 (2.1.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  equatable 2.1.0 (3.0.0 available)
+  file_picker 8.3.7 (13.1.0 available)
+  flutter_lints 5.0.0 (6.0.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  hooks 2.0.2 (2.2.0 available)
+  intl 0.20.2 (0.20.3 available)
+  jni_flutter 1.0.3 (1.0.4+1 available)
+  js 0.6.7 (0.7.2 available)
+  latlong2 0.9.1 (0.10.1 available)
+  lints 5.1.1 (6.1.0 available)
+  matcher 0.12.19 (0.12.20 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.17.0 (1.19.0 available)
+  native_toolchain_c 0.19.2 (0.19.5 available)
+  objective_c 9.5.0 (9.6.2 available)
+  platform 3.1.6 (3.2.0 available)
+  record_use 0.6.0 (1.1.1 available)
+  sqflite 2.4.2+1 (2.4.4+1 available)
+  sqflite_android 2.4.2+3 (2.4.4 available)
+  sqflite_common 2.5.8 (2.5.13+1 available)
+  sqflite_common_ffi 2.4.0+3 (2.4.3 available)
+  sqflite_darwin 2.4.2 (2.4.4 available)
+  sqflite_platform_interface 2.4.0 (2.4.2 available)
+  sqlite3 3.5.2 (3.7.0 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  synchronized 3.4.0+1 (3.4.2 available)
+  test_api 0.7.10 (0.7.14 available)
+  vector_math 2.2.0 (2.4.3 available)
+  win32 5.15.0 (6.4.0 available)
+Got dependencies!
+37 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Resolving dependencies...
+Downloading packages...
+  clock 1.1.2 (1.1.3 available)
+  code_assets 1.2.1 (2.1.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  equatable 2.1.0 (3.0.0 available)
+  file_picker 8.3.7 (13.1.0 available)
+  flutter_lints 5.0.0 (6.0.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  hooks 2.0.2 (2.2.0 available)
+  intl 0.20.2 (0.20.3 available)
+  jni_flutter 1.0.3 (1.0.4+1 available)
+  js 0.6.7 (0.7.2 available)
+  latlong2 0.9.1 (0.10.1 available)
+  lints 5.1.1 (6.1.0 available)
+  matcher 0.12.19 (0.12.20 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.17.0 (1.19.0 available)
+  native_toolchain_c 0.19.2 (0.19.5 available)
+  objective_c 9.5.0 (9.6.2 available)
+  platform 3.1.6 (3.2.0 available)
+  record_use 0.6.0 (1.1.1 available)
+  sqflite 2.4.2+1 (2.4.4+1 available)
+  sqflite_android 2.4.2+3 (2.4.4 available)
+  sqflite_common 2.5.8 (2.5.13+1 available)
+  sqflite_common_ffi 2.4.0+3 (2.4.3 available)
+  sqflite_darwin 2.4.2 (2.4.4 available)
+  sqflite_platform_interface 2.4.0 (2.4.2 available)
+  sqlite3 3.5.2 (3.7.0 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  synchronized 3.4.0+1 (3.4.2 available)
+  test_api 0.7.10 (0.7.14 available)
+  vector_math 2.2.0 (2.4.3 available)
+  win32 5.15.0 (6.4.0 available)
+Got dependencies!
+37 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing stm32-eg800k-fieldlink...                             
+No issues found! (ran in 11.7s)
+Resolving dependencies...
+Downloading packages...
+  clock 1.1.2 (1.1.3 available)
+  code_assets 1.2.1 (2.1.0 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  equatable 2.1.0 (3.0.0 available)
+  file_picker 8.3.7 (13.1.0 available)
+  flutter_lints 5.0.0 (6.0.0 available)
+  flutter_secure_storage 9.2.4 (11.2.0 available)
+  flutter_secure_storage_linux 1.2.3 (3.0.3 available)
+  flutter_secure_storage_macos 3.1.3 (4.0.0 available)
+  flutter_secure_storage_platform_interface 1.1.2 (2.1.1 available)
+  flutter_secure_storage_web 1.2.1 (2.1.1 available)
+  flutter_secure_storage_windows 3.1.2 (4.2.2 available)
+  hooks 2.0.2 (2.2.0 available)
+  intl 0.20.2 (0.20.3 available)
+  jni_flutter 1.0.3 (1.0.4+1 available)
+  js 0.6.7 (0.7.2 available)
+  latlong2 0.9.1 (0.10.1 available)
+  lints 5.1.1 (6.1.0 available)
+  matcher 0.12.19 (0.12.20 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.17.0 (1.19.0 available)
+  native_toolchain_c 0.19.2 (0.19.5 available)
+  objective_c 9.5.0 (9.6.2 available)
+  platform 3.1.6 (3.2.0 available)
+  record_use 0.6.0 (1.1.1 available)
+  sqflite 2.4.2+1 (2.4.4+1 available)
+  sqflite_android 2.4.2+3 (2.4.4 available)
+  sqflite_common 2.5.8 (2.5.13+1 available)
+  sqflite_common_ffi 2.4.0+3 (2.4.3 available)
+  sqflite_darwin 2.4.2 (2.4.4 available)
+  sqflite_platform_interface 2.4.0 (2.4.2 available)
+  sqlite3 3.5.2 (3.7.0 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  synchronized 3.4.0+1 (3.4.2 available)
+  test_api 0.7.10 (0.7.14 available)
+  vector_math 2.2.0 (2.4.3 available)
+  win32 5.15.0 (6.4.0 available)
+Got dependencies!
+37 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart
+00:00 +0: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/coordinate_transform_test.dart: Beijing matches the Kotlin GCJ-02 result within 1e-9 degrees
+00:00 +1: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +2: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +3: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +4: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +5: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +6: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +7: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +8: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +9: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +10: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +11: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +12: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +13: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:00 +14: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +15: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +16: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +17: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +18: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +19: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +20: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +21: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +22: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +23: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +24: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +25: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +26: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +27: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +28: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +29: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +30: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +31: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +32: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 360.0 px Android phone
+00:01 +33: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/position_map_test.dart: network fix uses its own marker and measured accuracy circle
+00:01 +34: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/realtime_test.dart: slow requests never overlap and unchanged reports do not rewrite the cache
+00:01 +35: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 390.0 px Android phone
+00:01 +36: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 390.0 px Android phone
+00:01 +37: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 390.0 px Android phone
+00:01 +38: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 390.0 px Android phone
+00:01 +39: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/app_test.dart: dashboard and history actions fit a 390.0 px Android phone
+00:01 +40: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/position_map_test.dart: updates and follow button use GCJ-02 without repeated shifting
+00:01 +41: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/position_map_test.dart: history supplies the corrected marker when no valid fix exists
+00:02 +42: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/position_map_test.dart: single-point track fits that point even with a different fix
+00:02 +43: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/position_map_test.dart: without a valid fix or history there is no device marker
+00:02 +44: D:/Android_APP_DevTools/build-workspaces/stm32-eg800k-fieldlink/test/position_map_test.dart: latitude is clamped only for display after conversion
+00:02 +45: All tests passed!

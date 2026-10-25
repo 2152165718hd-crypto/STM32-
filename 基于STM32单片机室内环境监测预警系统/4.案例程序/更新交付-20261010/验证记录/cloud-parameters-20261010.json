@@ -1,0 +1,59 @@
+{
+  "product_id": "e12w4fcPwE",
+  "device_name": "don1ng",
+  "checked_at": 1791623699,
+  "get_only": true,
+  "results": [
+    {
+      "endpoint": "thingmodel/query-device-property",
+      "code": 0,
+      "property_count": 35,
+      "property_identifiers": [
+        "alarm_high_mask",
+        "alarm_level",
+        "alarm_mask",
+        "buzzer_manual_on",
+        "buzzer_state",
+        "config_pending",
+        "display_mode",
+        "fan_forced",
+        "fan_manual_on",
+        "fan_mode",
+        "fan_state",
+        "fault_mask",
+        "gas_index",
+        "gas_index_high",
+        "gas_index_low",
+        "history_count",
+        "humidity",
+        "humidity_high",
+        "humidity_low",
+        "led_mask",
+        "muted",
+        "particle",
+        "particle_high",
+        "particle_low",
+        "pressure",
+        "pressure_high",
+        "pressure_low",
+        "record_seconds",
+        "report_seconds",
+        "rtc_valid",
+        "sample_seconds",
+        "storage_fault",
+        "temperature",
+        "temperature_high",
+        "temperature_low"
+      ]
+    },
+    {
+      "endpoint": "device/detail",
+      "code": 0,
+      "online_status": 0
+    }
+  ],
+  "reported_value_count": 0,
+  "device_online": false,
+  "model_identifiers_match_firmware": true,
+  "token_hmac_verified": true
+}

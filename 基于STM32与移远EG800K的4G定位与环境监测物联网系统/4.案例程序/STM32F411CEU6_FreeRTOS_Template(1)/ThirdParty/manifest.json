@@ -1,0 +1,164 @@
+[
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "LICENSE",
+    "sha256": "ffdfe63d82926a056699ab8b5f3603ac357841763938793d5c56f2a52013d9e3"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "README.md",
+    "sha256": "220a82560603caacf8368fb239dd46fed72ebcd759d4f2a84e0fb8638d4b7c39"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sensirion_common.c",
+    "sha256": "b27bff7da1d9a9ce91989e955f6ef38403c6b1c19cae52689d5df46e594d0797"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sensirion_common.h",
+    "sha256": "c42ed6ad2d6cd69d489fcc0c7f2bd23064db570969adb6a320d49b51c6e7dee5"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sensirion_config.h",
+    "sha256": "76a6211089ac94f9b5f54f401f8e329fae2a25c5d8e5eb079c4abad75cfc4dbd"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sensirion_i2c.c",
+    "sha256": "e1edf28ca40f542106b4c1fcc96bf29cdd17e134945650225e57ab4423a748cb"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sensirion_i2c.h",
+    "sha256": "75eb5af1bea249d238df54e630a09d5694829f793915189f1daf06bc4035056f"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sensirion_i2c_hal.h",
+    "sha256": "a086c8c9d6e59baf2584d827476084fa8048d79efd997807b2471aa95f0df65d"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sht3x_i2c.c",
+    "sha256": "a7fb72d7f7e53062c91db77817481c774f6ab79d5d7605f1e9eac3a30888263e"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sht3x_i2c.h",
+    "sha256": "6ba212e27c93f0df1d3354a2a8601a64b994ede1409a4471b79b19599033adbc"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sample-implementations/GPIO_bit_banging/sensirion_i2c_hal.c",
+    "sha256": "f1bc642f02dd303c35420a372e9e7212f1e19b88343bb5834e7618a65870d421"
+  },
+  {
+    "repository": "Sensirion/embedded-i2c-sht3x",
+    "commit": "4026a907aa9045ffc2a2813302e8ee5e69c96846",
+    "path": "sample-implementations/GPIO_bit_banging/sensirion_i2c_gpio.h",
+    "sha256": "cee385abc79acc5db4d7136811d334e4272b39a94a8819c1fb0ca540cc409d97"
+  },
+  {
+    "repository": "hamsadev/ril",
+    "commit": "378ccf4d0cfaeb0e1dad48ce78d155493bc63c71",
+    "path": "LICENSE",
+    "sha256": "6f497872816752d9c4202a85b51d0d3d5bba754c66dbf234b13d044cad85251a"
+  },
+  {
+    "repository": "hamsadev/ril",
+    "commit": "378ccf4d0cfaeb0e1dad48ce78d155493bc63c71",
+    "path": "README.md",
+    "sha256": "541894ce6dac34c1d230084fc8193f6fdf490b37f614066427ffe6ba5043243f"
+  },
+  {
+    "repository": "hamsadev/ril",
+    "commit": "378ccf4d0cfaeb0e1dad48ce78d155493bc63c71",
+    "path": "SourceCode/src/ril.c",
+    "sha256": "59dbdfa352f33cae4eda266883ec9693e418782a4e3a6b55ffcd69a2273bd5ad"
+  },
+  {
+    "repository": "hamsadev/ril",
+    "commit": "378ccf4d0cfaeb0e1dad48ce78d155493bc63c71",
+    "path": "SourceCode/src/ril_mqtt_client.c",
+    "sha256": "7d7bd8f910ff5b8987c0d18093883692856ca4b168b80dfff3582afd85e9b3e0"
+  },
+  {
+    "repository": "hamsadev/ril",
+    "commit": "378ccf4d0cfaeb0e1dad48ce78d155493bc63c71",
+    "path": "SourceCode/src/ril_network.c",
+    "sha256": "54b2c48764e1b58a3776ff002522dc4f2af0d9a76174508ce2158b8aa2ba8ccb"
+  },
+  {
+    "repository": "hamsadev/ril",
+    "commit": "378ccf4d0cfaeb0e1dad48ce78d155493bc63c71",
+    "path": "SourceCode/src/ril_system.c",
+    "sha256": "8090f3f81b546b9b8b38420c991c954c3cd996688edfbadf967571f4e9d269e2"
+  },
+  {
+    "repository": "hamsadev/ril",
+    "commit": "378ccf4d0cfaeb0e1dad48ce78d155493bc63c71",
+    "path": "SourceCode/inc/ril_mqtt_client.h",
+    "sha256": "34bd6e35d5bd8edcda0fd7ae59b1dfa4dad9c66ad658142567dd20ce65efa818"
+  },
+  {
+    "repository": "Shynspin/EG800K_MQTT",
+    "commit": "34bd0c79995c22bb75a138cf82693e934c10f04f",
+    "path": "README.md",
+    "sha256": "479b49e06e28e47b41022fc997f65e77a11bc370afe68c47e22874df5f3a962f"
+  },
+  {
+    "repository": "Shynspin/EG800K_MQTT",
+    "commit": "34bd0c79995c22bb75a138cf82693e934c10f04f",
+    "path": "EG800K_MQTT_Library/src/EG800K_MQTT.cpp",
+    "sha256": "26aa98803eb04797b9ffb726a46bc51095c2acbf14140fe648c37a5f2021c6f9"
+  },
+  {
+    "repository": "zserge/jsmn",
+    "commit": "25647e692c7906b96ffd2b05ca54c097948e879c",
+    "path": "jsmn.h",
+    "sha256": "c04533e9181e1e33baceb0f55ac449b05145bb936e8c68cc77dfe0d8277514fb"
+  },
+  {
+    "repository": "zserge/jsmn",
+    "commit": "25647e692c7906b96ffd2b05ca54c097948e879c",
+    "path": "LICENSE",
+    "sha256": "4675b94a50d2afe811c52785463c854f1156056632cce17cc7133939eac8ed55"
+  },
+  {
+    "repository": "user/TFT_ST7735",
+    "commit": "local-user-source",
+    "path": "TFT_ST7735.c",
+    "sha256": "bc23509b5566a889a9023b6d2365d6f422f7ca3839d7f307ca635e04777c6f8b"
+  },
+  {
+    "repository": "user/TFT_ST7735",
+    "commit": "local-user-source",
+    "path": "TFT_ST7735.h",
+    "sha256": "8ee81c0923f2a5c600dc5d967bf8be1efaa16bb5f11fa13194517b0946c2dbee"
+  },
+  {
+    "repository": "user/TFT_ST7735",
+    "commit": "local-user-source",
+    "path": "TFT_Data.c",
+    "sha256": "7e63c338b7fc1139837831857f3f4b5699300a2f0716249deb080d3924df9e1f"
+  },
+  {
+    "repository": "user/TFT_ST7735",
+    "commit": "local-user-source",
+    "path": "TFT_Data.h",
+    "sha256": "76b4d8374d5a505662478e8a3859ff075fed717605ba2e3eb214b5bba5c656b3"
+  }
+]

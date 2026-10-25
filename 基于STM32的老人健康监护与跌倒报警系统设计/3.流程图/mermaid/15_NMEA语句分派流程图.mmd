@@ -1,0 +1,10 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["校验后的 NMEA 语句"]) --> T{"语句类型"}
+    T -->|RMC / GGA| P["解析定位与时间<br/>GGA 补充海拔等信息"]
+    T -->|GSA / GSV| V["解析定位维度<br/>卫星数量和信号强度"]
+    T -->|TXT| A["解析天线状态"]
+    T -->|其他| E(["返回"])
+    P --> E
+    V --> E
+    A --> E

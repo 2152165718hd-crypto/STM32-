@@ -1,0 +1,10 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["合加速度<br/>8 点均值滤波"]) --> M{"寻峰？"}
+    M -->|是| P["更新峰值并检测回落"]
+    M -->|否| V["更新谷值<br/>有效回升则转寻峰"]
+    P --> Q{"有峰候选？"}
+    Q -->|否| E["更新历史并返回"]
+    Q -->|是| T["有效则步数加 1<br/>更新峰时间、阈值，转寻谷"]
+    T --> E
+    V --> E

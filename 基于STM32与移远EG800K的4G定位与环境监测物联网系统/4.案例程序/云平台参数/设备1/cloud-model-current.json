@@ -1,0 +1,786 @@
+{
+  "version": "1.0",
+  "profile": {
+    "industryId": "1",
+    "sceneId": "17",
+    "categoryId": "259",
+    "productId": "j9W6LuP3qF"
+  },
+  "properties": [
+    {
+      "identifier": "$OneNET_LBS",
+      "name": "基站定位",
+      "functionType": "s",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "array",
+        "specs": {
+          "length": 3,
+          "type": "struct",
+          "specs": [
+            {
+              "name": "移动网号",
+              "identifier": "mnc",
+              "dataType": {
+                "type": "int32",
+                "specs": {
+                  "max": "2147483647",
+                  "min": "-2147483648",
+                  "step": "",
+                  "unit": ""
+                }
+              }
+            },
+            {
+              "name": "移动国家号码",
+              "identifier": "mcc",
+              "dataType": {
+                "type": "int32",
+                "specs": {
+                  "max": "2147483647",
+                  "min": "-2147483648",
+                  "step": "",
+                  "unit": ""
+                }
+              }
+            },
+            {
+              "name": "地区区域码",
+              "identifier": "lac",
+              "dataType": {
+                "type": "int32",
+                "specs": {
+                  "max": "2147483647",
+                  "min": "-2147483648",
+                  "step": "",
+                  "unit": ""
+                }
+              }
+            },
+            {
+              "name": "基站码",
+              "identifier": "cid",
+              "dataType": {
+                "type": "int32",
+                "specs": {
+                  "max": "2147483647",
+                  "min": "-2147483648",
+                  "step": "",
+                  "unit": ""
+                }
+              }
+            },
+            {
+              "name": "网络制式",
+              "identifier": "networkType",
+              "dataType": {
+                "type": "int32",
+                "specs": {
+                  "max": "2147483647",
+                  "min": "-2147483648",
+                  "step": "",
+                  "unit": ""
+                }
+              }
+            },
+            {
+              "name": "信号强度",
+              "identifier": "ss",
+              "dataType": {
+                "type": "int32",
+                "specs": {
+                  "max": "2147483647",
+                  "min": "-2147483648",
+                  "step": "",
+                  "unit": ""
+                }
+              }
+            },
+            {
+              "name": "当前基站广播信号强度",
+              "identifier": "signalLength",
+              "dataType": {
+                "type": "int32",
+                "specs": {
+                  "max": "2147483647",
+                  "min": "-2147483648",
+                  "step": "",
+                  "unit": ""
+                }
+              }
+            },
+            {
+              "name": "移动台距以确定其发往基站的定时超前量",
+              "identifier": "ta",
+              "dataType": {
+                "type": "int32",
+                "specs": {
+                  "max": "2147483647",
+                  "min": "-2147483648",
+                  "step": "",
+                  "unit": ""
+                }
+              }
+            },
+            {
+              "name": "基站信息数字进制",
+              "identifier": "flag",
+              "dataType": {
+                "type": "int32",
+                "specs": {
+                  "max": "2147483647",
+                  "min": "-2147483648",
+                  "step": "",
+                  "unit": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "$OneNET_LBS_WIFI",
+      "name": "WiFi定位",
+      "functionType": "s",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "struct",
+        "specs": [
+          {
+            "name": "移动用户识别码",
+            "identifier": "imsi",
+            "dataType": {
+              "type": "string",
+              "specs": {
+                "length": 255
+              }
+            }
+          },
+          {
+            "name": "设备接入基站时对应的网关ip",
+            "identifier": "serverip",
+            "dataType": {
+              "type": "string",
+              "specs": {
+                "length": 255
+              }
+            }
+          },
+          {
+            "name": "可以接收到的热点mac信息",
+            "identifier": "macs",
+            "dataType": {
+              "type": "string",
+              "specs": {
+                "length": 255
+              }
+            }
+          },
+          {
+            "name": "已连热点mac信息",
+            "identifier": "mmac",
+            "dataType": {
+              "type": "string",
+              "specs": {
+                "length": 255
+              }
+            }
+          },
+          {
+            "name": "手机mac码",
+            "identifier": "smac",
+            "dataType": {
+              "type": "string",
+              "specs": {
+                "length": 255
+              }
+            }
+          },
+          {
+            "name": "IOS手机的idfa",
+            "identifier": "idfa",
+            "dataType": {
+              "type": "string",
+              "specs": {
+                "length": 255
+              }
+            }
+          }
+        ]
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "altitude",
+      "name": "海拔高度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "max": "20000",
+          "min": "-1000",
+          "step": "0.01",
+          "unit": "m"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "csq",
+      "name": "蜂窝信号质量",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "0~31为信号质量；99为未知。设备离线由OneNET连接状态判定。",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "max": "99",
+          "min": "0",
+          "step": "1",
+          "unit": ""
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "gnss_status",
+      "name": "定位能力与搜星状态",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "诊断-1表示未知；星座位1为GPS、位2为北斗，来自实际NMEA观测；辅助已确认仅表示命令启用成功",
+      "dataType": {
+        "type": "struct",
+        "specs": [
+          {
+            "name": "搜星阶段",
+            "identifier": "phase",
+            "dataType": {
+              "type": "enum",
+              "specs": {
+                "0": "准备",
+                "1": "搜星",
+                "2": "卫星位置可用"
+              }
+            }
+          },
+          {
+            "name": "已用卫星或未知-1",
+            "identifier": "satellites_used",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "99",
+                "min": "-1",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "可见卫星或未知-1",
+            "identifier": "satellites_visible",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "300",
+                "min": "-1",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "HDOP或未知-1",
+            "identifier": "hdop",
+            "dataType": {
+              "type": "float",
+              "specs": {
+                "max": "327.67",
+                "min": "-1",
+                "step": "0.01",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "最高CN0或未知-1",
+            "identifier": "cn0",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "99",
+                "min": "-1",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "距优质定位秒数",
+            "identifier": "search_s",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "4294967",
+                "min": "0",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "WiFi冷却剩余秒数",
+            "identifier": "wifi_wait_s",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "1800",
+                "min": "0",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "卫星诊断能力",
+            "identifier": "nmea",
+            "dataType": {
+              "type": "enum",
+              "specs": {
+                "0": "未知",
+                "1": "不支持",
+                "2": "就绪",
+                "3": "执行中",
+                "4": "已确认",
+                "5": "失败或无覆盖"
+              }
+            }
+          },
+          {
+            "name": "实际观测星座位图",
+            "identifier": "constellations",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "3",
+                "min": "0",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "网络辅助能力",
+            "identifier": "agnss",
+            "dataType": {
+              "type": "enum",
+              "specs": {
+                "0": "未知",
+                "1": "不支持",
+                "2": "就绪",
+                "3": "执行中",
+                "4": "已确认",
+                "5": "失败或无覆盖"
+              }
+            }
+          },
+          {
+            "name": "WiFi定位状态",
+            "identifier": "wifi",
+            "dataType": {
+              "type": "enum",
+              "specs": {
+                "0": "未知",
+                "1": "不支持",
+                "2": "就绪",
+                "3": "执行中",
+                "4": "已确认",
+                "5": "失败或无覆盖"
+              }
+            }
+          },
+          {
+            "name": "基站定位状态",
+            "identifier": "cell",
+            "dataType": {
+              "type": "enum",
+              "specs": {
+                "0": "未知",
+                "1": "不支持",
+                "2": "就绪",
+                "3": "执行中",
+                "4": "已确认",
+                "5": "失败或无覆盖"
+              }
+            }
+          },
+          {
+            "name": "HTTPS查询能力",
+            "identifier": "https",
+            "dataType": {
+              "type": "enum",
+              "specs": {
+                "0": "未知",
+                "1": "不支持",
+                "2": "就绪",
+                "3": "执行中",
+                "4": "已确认",
+                "5": "失败或无覆盖"
+              }
+            }
+          }
+        ]
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "gnss_valid",
+      "name": "定位数据有效",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "有效",
+          "false": "无效"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "humidity",
+      "name": "相对湿度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "max": "100",
+          "min": "0",
+          "step": "0.01",
+          "unit": "%"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "latitude",
+      "name": "纬度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "WGS84十进制度；仅gnss_valid=true时更新",
+      "dataType": {
+        "type": "double",
+        "specs": {
+          "max": "90",
+          "min": "-90",
+          "step": "0.0000001",
+          "unit": "°"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "location",
+      "name": "融合定位结果",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "WGS84；valid结合位置年龄和max_age_s判断；精度-1表示未知；不改变旧GNSS属性语义",
+      "dataType": {
+        "type": "struct",
+        "specs": [
+          {
+            "name": "纬度",
+            "identifier": "latitude",
+            "dataType": {
+              "type": "double",
+              "specs": {
+                "max": "90",
+                "min": "-90",
+                "step": "0.0000001",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "经度",
+            "identifier": "longitude",
+            "dataType": {
+              "type": "double",
+              "specs": {
+                "max": "180",
+                "min": "-180",
+                "step": "0.0000001",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "位置有效",
+            "identifier": "valid",
+            "dataType": {
+              "type": "bool",
+              "specs": {
+                "true": "是",
+                "false": "否"
+              }
+            }
+          },
+          {
+            "name": "位置来源",
+            "identifier": "source",
+            "dataType": {
+              "type": "enum",
+              "specs": {
+                "0": "无",
+                "1": "GNSS",
+                "2": "WiFi",
+                "3": "Cell",
+                "4": "GNSS与WiFi融合"
+              }
+            }
+          },
+          {
+            "name": "精度米或未知-1",
+            "identifier": "accuracy_m",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "1000000",
+                "min": "-1",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "精度为估计",
+            "identifier": "accuracy_estimated",
+            "dataType": {
+              "type": "bool",
+              "specs": {
+                "true": "是",
+                "false": "否"
+              }
+            }
+          },
+          {
+            "name": "UTC采样时间",
+            "identifier": "sampled_at",
+            "dataType": {
+              "type": "string",
+              "specs": {
+                "length": 32
+              }
+            }
+          },
+          {
+            "name": "位置年龄秒",
+            "identifier": "age_s",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "4294967",
+                "min": "0",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "有效期秒",
+            "identifier": "max_age_s",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "120",
+                "min": "0",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "采样序号",
+            "identifier": "sequence",
+            "dataType": {
+              "type": "int32",
+              "specs": {
+                "max": "2147483647",
+                "min": "0",
+                "step": "1",
+                "unit": ""
+              }
+            }
+          },
+          {
+            "name": "坐标系WGS84",
+            "identifier": "coordinate_system",
+            "dataType": {
+              "type": "string",
+              "specs": {
+                "length": 16
+              }
+            }
+          }
+        ]
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "longitude",
+      "name": "经度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "WGS84十进制度；仅gnss_valid=true时更新",
+      "dataType": {
+        "type": "double",
+        "specs": {
+          "max": "180",
+          "min": "-180",
+          "step": "0.0000001",
+          "unit": "°"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "mqtt_connected",
+      "name": "终端MQTT连接状态",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "已连接",
+          "false": "未连接"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "network_registered",
+      "name": "蜂窝网络已注册",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "已注册",
+          "false": "未注册"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "report_interval",
+      "name": "数据上报周期",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认2秒；支持1秒；本地、USB和云端修改共用校验及Flash保存",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "max": "3600",
+          "min": "1",
+          "step": "1",
+          "unit": "s"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "sensor_valid",
+      "name": "温湿度数据有效",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "有效",
+          "false": "无效"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "speed",
+      "name": "地面速度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "max": "1000",
+          "min": "0",
+          "step": "0.01",
+          "unit": "m/s"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "temperature",
+      "name": "环境温度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "max": "125",
+          "min": "-40",
+          "step": "0.01",
+          "unit": "°C"
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    },
+    {
+      "identifier": "utc_time",
+      "name": "UTC授时",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "YYYY-MM-DDTHH:mm:ssZ；无有效授时时不提交该字段",
+      "dataType": {
+        "type": "string",
+        "specs": {
+          "length": 32
+        }
+      },
+      "functionMode": "property",
+      "required": false
+    }
+  ],
+  "events": [],
+  "services": [],
+  "combs": []
+}

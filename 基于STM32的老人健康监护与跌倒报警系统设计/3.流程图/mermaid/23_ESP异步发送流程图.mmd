@@ -1,0 +1,12 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["提交待发送报文"]) --> R{"连接正常<br/>且发送空闲？"}
+    R -->|否| B(["返回忙或失败"])
+    R -->|是| C["复制报文并发 CIPSEND"]
+    C --> P["等待提示符 ＞<br/>再启动 UART 中断发送"]
+    P --> T["等待 UART 发送完成"]
+    T --> A["等待 SEND OK"]
+    A -->|成功| E(["复位发送状态"])
+    P -. "失败或超时" .-> F["清除连接和发送状态<br/>记录失败，准备重连"]
+    T -. "超时" .-> F
+    A -->|失败或超时| F

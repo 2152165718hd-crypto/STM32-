@@ -1,0 +1,74 @@
+INSTRUMENTATION_STATUS: class=com.don1ng.environmentmonitor.CloudReadOnlyTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stream=
+com.don1ng.environmentmonitor.CloudReadOnlyTest:
+INSTRUMENTATION_STATUS: test=existingOneNetProductCanBeReadFromAndroid
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.don1ng.environmentmonitor.CloudReadOnlyTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=1
+INSTRUMENTATION_STATUS: stack=java.lang.AssertionError: expected:<[temperature, temperature_low, temperature_high, humidity, humidity_low, humidity_high, particle, particle_low, particle_high, pressure, pressure_low, pressure_high, gas_index, gas_index_low, gas_index_high, fan_state, buzzer_state, fan_forced, muted, rtc_valid, storage_fault, config_pending, led_mask, alarm_mask, alarm_high_mask, fault_mask, alarm_level, history_count, sample_seconds, record_seconds, report_seconds, display_mode, fan_mode, fan_manual_on, buzzer_manual_on]> but was:<[]>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.don1ng.environmentmonitor.CloudReadOnlyTest$existingOneNetProductCanBeReadFromAndroid$1.invokeSuspend(CloudReadOnlyTest.kt:27)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:95)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:69)
+	at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source:1)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:47)
+	at kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source:1)
+	at com.don1ng.environmentmonitor.CloudReadOnlyTest.existingOneNetProductCanBeReadFromAndroid(CloudReadOnlyTest.kt:17)
+
+INSTRUMENTATION_STATUS: stream=
+Error in existingOneNetProductCanBeReadFromAndroid(com.don1ng.environmentmonitor.CloudReadOnlyTest):
+java.lang.AssertionError: expected:<[temperature, temperature_low, temperature_high, humidity, humidity_low, humidity_high, particle, particle_low, particle_high, pressure, pressure_low, pressure_high, gas_index, gas_index_low, gas_index_high, fan_state, buzzer_state, fan_forced, muted, rtc_valid, storage_fault, config_pending, led_mask, alarm_mask, alarm_high_mask, fault_mask, alarm_level, history_count, sample_seconds, record_seconds, report_seconds, display_mode, fan_mode, fan_manual_on, buzzer_manual_on]> but was:<[]>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.don1ng.environmentmonitor.CloudReadOnlyTest$existingOneNetProductCanBeReadFromAndroid$1.invokeSuspend(CloudReadOnlyTest.kt:27)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:95)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:69)
+	at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source:1)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:47)
+	at kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source:1)
+	at com.don1ng.environmentmonitor.CloudReadOnlyTest.existingOneNetProductCanBeReadFromAndroid(CloudReadOnlyTest.kt:17)
+
+INSTRUMENTATION_STATUS: test=existingOneNetProductCanBeReadFromAndroid
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 1.582
+There was 1 failure:
+1) existingOneNetProductCanBeReadFromAndroid(com.don1ng.environmentmonitor.CloudReadOnlyTest)
+java.lang.AssertionError: expected:<[temperature, temperature_low, temperature_high, humidity, humidity_low, humidity_high, particle, particle_low, particle_high, pressure, pressure_low, pressure_high, gas_index, gas_index_low, gas_index_high, fan_state, buzzer_state, fan_forced, muted, rtc_valid, storage_fault, config_pending, led_mask, alarm_mask, alarm_high_mask, fault_mask, alarm_level, history_count, sample_seconds, record_seconds, report_seconds, display_mode, fan_mode, fan_manual_on, buzzer_manual_on]> but was:<[]>
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotEquals(Assert.java:835)
+	at org.junit.Assert.assertEquals(Assert.java:120)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at com.don1ng.environmentmonitor.CloudReadOnlyTest$existingOneNetProductCanBeReadFromAndroid$1.invokeSuspend(CloudReadOnlyTest.kt:27)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:101)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:95)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:69)
+	at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source:1)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:47)
+	at kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source:1)
+	at com.don1ng.environmentmonitor.CloudReadOnlyTest.existingOneNetProductCanBeReadFromAndroid(CloudReadOnlyTest.kt:17)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

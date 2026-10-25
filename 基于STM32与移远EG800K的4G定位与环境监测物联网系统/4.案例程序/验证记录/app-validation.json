@@ -1,0 +1,46 @@
+{
+  "version": "1.1.1+4",
+  "verified_local_date": "2026-10-07",
+  "apk_sha256": "3a5750deda321687f06e16b69ec6656197458db5e57bb940ddf2cdff62c7ef7a",
+  "flutter_analyze": {
+    "status": "passed",
+    "issues": 0,
+    "command": "./Tools/build.ps1 -Check",
+    "log": "flutter-check.log"
+  },
+  "flutter_test": {
+    "status": "passed",
+    "passed": 45,
+    "failed": 0,
+    "files": [
+      "test/app_test.dart",
+      "test/coordinate_transform_test.dart",
+      "test/gnss_delivery_test.dart",
+      "test/location_test.dart",
+      "test/position_map_test.dart",
+      "test/protocol_test.dart",
+      "test/provisioning_test.dart",
+      "test/realtime_test.dart"
+    ],
+    "new_coverage_scenarios": [
+      "Automatic connection on first installation",
+      "Old saved connection replaced before first request on upgrade",
+      "Explicit later settings preserved across launches",
+      "New delivery profile reapplies credentials",
+      "Expired provisioned token rejected without querying old device"
+    ]
+  },
+  "release_apk_build": {
+    "status": "passed",
+    "command": "./Tools/build.ps1",
+    "log": "flutter-build.log"
+  },
+  "installation_tested": false,
+  "android_devices_connected": 0,
+  "current_ui_screenshots_captured": false,
+  "hardware_programmed": false,
+  "evidence_scope": "Flutter analyzer/tests and APK binary checks; live read-only OneNET endpoints; no phone or board installation this release",
+  "final_label_correction": "About label updated from FieldLink 1.1.0 to 1.1.1 after functional tests; final release binary checked",
+  "source_digests": "source-digests.json",
+  "final_analyzer_log": "flutter-analyze-final.log"
+}

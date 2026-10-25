@@ -1,0 +1,11 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["指标报警判定"]) --> H{"心率有效？"}
+    H -->|否| HC["清除心率报警"]
+    H -->|是| HU["按心率上限与 5 bpm 回差<br/>更新心率报警"]
+    HC --> O{"血氧有效？"}
+    HU --> O
+    O -->|否| OC["清除血氧报警"]
+    O -->|是| OU["按血氧下限与 2% 回差<br/>更新血氧报警"]
+    OC --> E(["合并两类报警并返回"])
+    OU --> E

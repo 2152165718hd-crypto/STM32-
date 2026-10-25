@@ -1,0 +1,17 @@
+﻿Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Environment Monitor, OU=Graduation Project, O=don1ng, C=CN
+Signer #1 certificate SHA-256 digest: 9901d9a0a3f9113043b42f45f6a96e096cdf3042796d14a161a573ff09407c31
+Signer #1 certificate SHA-1 digest: b8bf882226f40535de5a8c2f7d29ffdb22d602f5
+Signer #1 certificate MD5 digest: a6fda02cebf078ba9ca499479115b689
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: b9172d16543a2bcbffd7731262483ec3a741f9e0efc438f30979fdfc0d9223a3
+Signer #1 public key SHA-1 digest: 64b99cb80d62d43b2878719d61567c3d7f427a88
+Signer #1 public key MD5 digest: dce335af37d0b334c5180f070719c91d

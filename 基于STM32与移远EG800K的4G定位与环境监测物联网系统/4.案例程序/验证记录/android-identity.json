@@ -1,0 +1,16 @@
+{
+  "utc": "2026-10-07T14:42:26.477946+00:00",
+  "after": {
+    "file": "FieldLink-1.1.1-release.apk",
+    "package": "com.stm32.field_link",
+    "version_code": 4,
+    "version_name": "1.1.1",
+    "certificate_sha256": "9a7581233fe40102894ad0ac75c18e51c9e11418307bfb9aff80ad2f68564a98",
+    "sha256": "3a5750deda321687f06e16b69ec6656197458db5e57bb940ddf2cdff62c7ef7a",
+    "bytes": 53595599
+  },
+  "expected_certificate_sha256": "9a7581233fe40102894ad0ac75c18e51c9e11418307bfb9aff80ad2f68564a98",
+  "compatible_for_in_place_upgrade": true,
+  "installation_tested": false,
+  "verification_method": "APK signature, maintained signing certificate, package and source version"
+}

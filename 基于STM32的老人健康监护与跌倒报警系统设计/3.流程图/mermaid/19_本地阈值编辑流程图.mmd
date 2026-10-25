@@ -1,0 +1,10 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入编辑并备份原值"]) --> K{"编辑按键"}
+    K -->|UP / DOWN| V["按步长修改阈值<br/>限制在允许范围内"]
+    V --> U["变化则回调并标记上报<br/>请求刷新，继续编辑"]
+    U --> K
+    K -->|ENTER| C["保留当前值并退出"]
+    K -->|BACK| B["恢复备份并执行回调"]
+    B --> E(["返回所属菜单"])
+    C --> E

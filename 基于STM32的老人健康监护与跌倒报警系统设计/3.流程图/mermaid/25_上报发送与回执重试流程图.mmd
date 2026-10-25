@@ -1,0 +1,10 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["仍有待确认消息"]) --> T{"回执超时？"}
+    T -->|是| N{"发送次数<br/>≥ 3？"}
+    N -->|是| R["重新标记待上报<br/>释放当前消息并请求重连"]
+    N -->|否| W["解除回执等待"]
+    T -->|否| P["允许重发时提交原 JSON<br/>受理成功计次并等待回执"]
+    W --> P
+    P --> E(["本轮返回"])
+    R --> E

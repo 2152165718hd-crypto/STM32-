@@ -1,0 +1,12 @@
+{
+  "version": "1.1.1+4",
+  "application_about_label": "FieldLink 1.1.1",
+  "source_files": {
+    "lib/coordinate_transform.dart": "9a59c67577033de387de75998b2dd45e01096b53b624fc395f654b2a691b4a2f",
+    "lib/data.dart": "7f5b99a1bb9d047aaf805f215e2f274b1164f1e0421b16fcdde74ff3d717ef49",
+    "lib/device_defaults.dart": "9bf271cb321bb2ad0543e1eef74565eab9f3ec347d7e74faa5240672120c1083",
+    "lib/main.dart": "9265191209aa97f496c06f65066aad2a8d88226c1a90c883059d3b44ee57f1a9",
+    "lib/models.dart": "ee5f9b5294a008bd1fce654058412ec0bd4a6cc4f61282eddc7cacda03031273",
+    "lib/widgets.dart": "709c3ba64fd922ad0982bbf455533625dcc1e83acba7736064be90424f0ba33d"
+  }
+}

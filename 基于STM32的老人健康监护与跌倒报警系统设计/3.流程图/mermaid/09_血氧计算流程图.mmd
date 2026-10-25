@@ -1,0 +1,7 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入血氧计算"]) --> A["样本 ≥ 50 时<br/>求两路 DC、AC"]
+    A --> Q{"样本与幅度<br/>均有效？"}
+    Q -->|否| E(["返回"])
+    Q -->|是| R["计算 R100<br/>索引有效则查表更新血氧"]
+    R --> E

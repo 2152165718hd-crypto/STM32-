@@ -1,0 +1,9 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入运动采集"]) --> R{"参数有效<br/>且已就绪？"}
+    R -->|否| F(["返回失败"])
+    R -->|是| I["软件 I2C 连读 14 字节"]
+    I --> Q{"读取成功？"}
+    Q -->|否| F
+    Q -->|是| D["转换三轴原始值<br/>换算加速度并计算合加速度"]
+    D --> E(["返回成功"])

@@ -1,0 +1,2 @@
+e98945f832a1869059134744aacb2882bf0f971cd9650d48fc3e766b2ae49fe7  environment-monitor-1.0.1.apk
+2b05c177668695b9676901524ee082ce1181fd720e1a5a9dcf3a238b7eb3a896  environment-monitor-1.0.1-source.zip

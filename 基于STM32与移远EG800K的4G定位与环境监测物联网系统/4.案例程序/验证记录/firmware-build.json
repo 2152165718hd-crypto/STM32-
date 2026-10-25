@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-07T14:25:02.276936+00:00",
+  "compiler": "AC5 5.06 update 7 build 960",
+  "errors": 0,
+  "warnings": 0,
+  "memory_bytes": {
+    "code": 106976,
+    "ro": 20716,
+    "rw": 1148,
+    "zi": 102684,
+    "ram_total": 103832,
+    "ram_margin": 27240
+  },
+  "hex_start": "0x8000000",
+  "hex_end_exclusive": "0x801f494",
+  "hex_sha256": "63939c937660a4a1bbfd53663d551bb108d54d765b832036ef524e0b40db8d03",
+  "bin_sha256": "68c13bd2f8bfd40ab7f735edc695cedd2bb0d661b213c8a630761d1548348d39"
+}

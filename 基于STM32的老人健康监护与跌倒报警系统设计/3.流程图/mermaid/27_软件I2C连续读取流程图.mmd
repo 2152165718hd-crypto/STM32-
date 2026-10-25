@@ -1,0 +1,10 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入连续寄存器读取"]) --> V{"参数有效？"}
+    V -->|否| F(["返回失败"])
+    V -->|是| W["START、写地址、寄存器地址<br/>重复 START、读地址"]
+    W --> A{"地址字节<br/>均获 ACK？"}
+    A -->|否| X["发送 STOP"]
+    X --> F
+    A -->|是| R["连续读取指定字节<br/>末字节 NACK，其余 ACK"]
+    R --> E(["STOP 后返回成功"])

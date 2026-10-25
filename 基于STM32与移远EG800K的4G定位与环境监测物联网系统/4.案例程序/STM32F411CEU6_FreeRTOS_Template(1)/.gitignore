@@ -1,0 +1,6 @@
+Config/cloud_credentials.h
+Tools/.deps/
+Tools/__pycache__/
+Output/Tests/
+Projects/MDK_ARM/*.uvguix.*
+Projects/MDK_ARM/*.uvoptx

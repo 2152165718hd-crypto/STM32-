@@ -1,0 +1,10 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["菜单模式收到按键"]) --> K{"按键类型"}
+    K -->|UP / DOWN| N["循环移动光标<br/>调整滚动位置"]
+    K -->|BACK| B["返回上级菜单"]
+    K -->|ENTER| T["按项目类型操作<br/>子菜单、动作、开关、数值、页面"]
+    N --> R["请求刷新"]
+    B --> R
+    T --> R
+    R --> E(["返回"])

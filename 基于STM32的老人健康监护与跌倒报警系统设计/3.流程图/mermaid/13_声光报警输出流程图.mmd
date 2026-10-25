@@ -1,0 +1,11 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入报警任务"]) --> F{"跌倒报警？"}
+    F -->|是| FA["持续鸣响<br/>LED 每 200 ms 翻转"]
+    F -->|否| V{"指标报警？"}
+    V -->|是| VA["蜂鸣器与 LED 同步<br/>开 200 ms，关 800 ms"]
+    V -->|否| N["按本地手动状态输出"]
+    FA --> T["若鸣响测试有效<br/>则强制蜂鸣器开启"]
+    VA --> T
+    N --> T
+    T --> E(["返回"])

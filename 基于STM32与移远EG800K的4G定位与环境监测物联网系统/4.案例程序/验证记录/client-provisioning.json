@@ -1,0 +1,19 @@
+{
+  "product_id": "j9W6LuP3qF",
+  "device_name": "1",
+  "firmware_contains_client_identity_token_and_mqtt_host": true,
+  "app_automatic_connection_token_present": true,
+  "app_architectures": [
+    "lib/arm64-v8a/libapp.so",
+    "lib/armeabi-v7a/libapp.so",
+    "lib/x86_64/libapp.so"
+  ],
+  "apk_entries_checked": 76,
+  "device_keys_absent_from_firmware_and_apk": true,
+  "previous_device_token_absent_from_new_artifacts": true,
+  "android_sha256": "3a5750deda321687f06e16b69ec6656197458db5e57bb940ddf2cdff62c7ef7a",
+  "hardware_programmed_this_release": false,
+  "android_installation_tested": false,
+  "app_about_version_matches_release": true,
+  "source_digests": "source-digests.json"
+}

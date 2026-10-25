@@ -1,0 +1,795 @@
+{
+  "properties": [
+    {
+      "identifier": "temperature",
+      "name": "温度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "无效时不更新数值；同时读取 fault_mask。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "-40",
+          "max": "85",
+          "unit": "℃",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "humidity",
+      "name": "相对湿度",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "无效时不更新数值；同时读取 fault_mask。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "100",
+          "unit": "%RH",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "particle",
+      "name": "颗粒物",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "无效时不更新数值；同时读取 fault_mask。",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "16383",
+          "unit": "μg/m³",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "pressure",
+      "name": "气压",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "无效时不更新数值；同时读取 fault_mask。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "300",
+          "max": "1100",
+          "unit": "hPa",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "gas_index",
+      "name": "气体相对值",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "无效时不更新数值；同时读取 fault_mask。AO 0～4.5 V 映射 0～100%，不是 ppm。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "100",
+          "unit": "%",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "fan_state",
+      "name": "风扇实际状态",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "是",
+          "false": "否"
+        }
+      }
+    },
+    {
+      "identifier": "buzzer_state",
+      "name": "蜂鸣实际状态",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "是",
+          "false": "否"
+        }
+      }
+    },
+    {
+      "identifier": "fan_forced",
+      "name": "报警强制排风",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "是",
+          "false": "否"
+        }
+      }
+    },
+    {
+      "identifier": "muted",
+      "name": "报警消音",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "是",
+          "false": "否"
+        }
+      }
+    },
+    {
+      "identifier": "rtc_valid",
+      "name": "RTC时间有效",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "是",
+          "false": "否"
+        }
+      }
+    },
+    {
+      "identifier": "storage_fault",
+      "name": "存储故障",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "是",
+          "false": "否"
+        }
+      }
+    },
+    {
+      "identifier": "config_pending",
+      "name": "配置待保存",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "是",
+          "false": "否"
+        }
+      }
+    },
+    {
+      "identifier": "led_mask",
+      "name": "LED实际位图",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "bit0～bit3 对应 LED1～LED4",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "15",
+          "unit": "",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "alarm_mask",
+      "name": "活动异常位图",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "bit0～4：温度、湿度、颗粒物、气压、气体",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "31",
+          "unit": "",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "alarm_high_mask",
+      "name": "上限异常位图",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "相同位定义；活动且未置位表示下限异常",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "31",
+          "unit": "",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "alarm_level",
+      "name": "最高报警等级",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "0 正常，1 一级，2 二级",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "2",
+          "unit": "",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "fault_mask",
+      "name": "传感器无效位图",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "bit0～4：温度、湿度、颗粒物、气压、气体；置位表示数据无效或过期",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "31",
+          "unit": "",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "history_count",
+      "name": "本地历史条数",
+      "functionType": "u",
+      "accessMode": "r",
+      "desc": "循环覆盖；RTC 无效的记录标记未校时",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "992",
+          "unit": "",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "temperature_low",
+      "name": "温度下限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 10℃；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "-40",
+          "max": "85",
+          "unit": "℃",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "temperature_high",
+      "name": "温度上限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 35℃；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "-40",
+          "max": "85",
+          "unit": "℃",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "humidity_low",
+      "name": "相对湿度下限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 20%RH；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "100",
+          "unit": "%RH",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "humidity_high",
+      "name": "相对湿度上限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 80%RH；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "100",
+          "unit": "%RH",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "particle_low",
+      "name": "颗粒物下限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 0μg/m³；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "16383",
+          "unit": "μg/m³",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "particle_high",
+      "name": "颗粒物上限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 75μg/m³；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "0",
+          "max": "16383",
+          "unit": "μg/m³",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "pressure_low",
+      "name": "气压下限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 900hPa；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "300",
+          "max": "1100",
+          "unit": "hPa",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "pressure_high",
+      "name": "气压上限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 1100hPa；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "300",
+          "max": "1100",
+          "unit": "hPa",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "gas_index_low",
+      "name": "气体相对值下限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 0%；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "100",
+          "unit": "%",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "gas_index_high",
+      "name": "气体相对值上限",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 60%；同一指标下限必须小于上限。",
+      "dataType": {
+        "type": "float",
+        "specs": {
+          "min": "0",
+          "max": "100",
+          "unit": "%",
+          "step": "0.01"
+        }
+      }
+    },
+    {
+      "identifier": "sample_seconds",
+      "name": "采集周期",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 2s；记录周期不得短于采集周期。",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "2",
+          "max": "60",
+          "unit": "s",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "record_seconds",
+      "name": "记录周期",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 60s；记录周期不得短于采集周期。",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "10",
+          "max": "3600",
+          "unit": "s",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "report_seconds",
+      "name": "上报周期",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 5s；范围 2～3600s。",
+      "dataType": {
+        "type": "int32",
+        "specs": {
+          "min": "2",
+          "max": "3600",
+          "unit": "s",
+          "step": "1"
+        }
+      }
+    },
+    {
+      "identifier": "display_mode",
+      "name": "显示模式",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "自动模式 5 秒翻页，操作后 30 秒恢复轮播。",
+      "dataType": {
+        "type": "enum",
+        "specs": {
+          "0": "自动",
+          "1": "手动"
+        }
+      }
+    },
+    {
+      "identifier": "fan_mode",
+      "name": "风扇模式",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 0；风扇实际输出始终服从报警接管。",
+      "dataType": {
+        "type": "enum",
+        "specs": {
+          "0": "自动",
+          "1": "手动"
+        }
+      }
+    },
+    {
+      "identifier": "fan_manual_on",
+      "name": "手动风扇开关",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 false；报警具有更高优先级。",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "是",
+          "false": "否"
+        }
+      }
+    },
+    {
+      "identifier": "buzzer_manual_on",
+      "name": "手动蜂鸣开关",
+      "functionType": "u",
+      "accessMode": "rw",
+      "desc": "默认 false；报警具有更高优先级。",
+      "dataType": {
+        "type": "bool",
+        "specs": {
+          "true": "是",
+          "false": "否"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "identifier": "alarm_begin",
+      "name": "报警发生",
+      "functionType": "u",
+      "eventType": "alert",
+      "desc": "北京时间显示，事件 time 为 UTC 毫秒；无效时省略 time。",
+      "outputData": [
+        {
+          "identifier": "alarm_mask",
+          "name": "活动异常位图",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "31",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "high_mask",
+          "name": "上限异常位图",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "31",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "level",
+          "name": "最高等级",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "2",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "fault_mask",
+          "name": "无效位图",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "31",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "time_valid",
+          "name": "事件时间有效",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "是",
+              "false": "否"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "alarm_upgrade",
+      "name": "新增异常或升级",
+      "functionType": "u",
+      "eventType": "alert",
+      "desc": "北京时间显示，事件 time 为 UTC 毫秒；无效时省略 time。",
+      "outputData": [
+        {
+          "identifier": "alarm_mask",
+          "name": "活动异常位图",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "31",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "high_mask",
+          "name": "上限异常位图",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "31",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "level",
+          "name": "最高等级",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "2",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "fault_mask",
+          "name": "无效位图",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "31",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "time_valid",
+          "name": "事件时间有效",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "是",
+              "false": "否"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "alarm_recover",
+      "name": "报警恢复",
+      "functionType": "u",
+      "eventType": "info",
+      "desc": "北京时间显示，事件 time 为 UTC 毫秒；无效时省略 time。",
+      "outputData": [
+        {
+          "identifier": "alarm_mask",
+          "name": "活动异常位图",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "31",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "high_mask",
+          "name": "上限异常位图",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "31",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "level",
+          "name": "最高等级",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "2",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "fault_mask",
+          "name": "无效位图",
+          "dataType": {
+            "type": "int32",
+            "specs": {
+              "min": "0",
+              "max": "31",
+              "unit": "",
+              "step": "1"
+            }
+          }
+        },
+        {
+          "identifier": "time_valid",
+          "name": "事件时间有效",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "是",
+              "false": "否"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "identifier": "set_mute",
+      "name": "设置报警消音",
+      "functionType": "u",
+      "callType": "async",
+      "desc": "仅影响蜂鸣，新增异常或升级会重新提醒；全部恢复后自动清除。",
+      "input": [
+        {
+          "identifier": "muted",
+          "name": "消音开关",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "是",
+              "false": "否"
+            }
+          }
+        }
+      ],
+      "output": [
+        {
+          "identifier": "result",
+          "name": "处理成功",
+          "dataType": {
+            "type": "bool",
+            "specs": {
+              "true": "是",
+              "false": "否"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

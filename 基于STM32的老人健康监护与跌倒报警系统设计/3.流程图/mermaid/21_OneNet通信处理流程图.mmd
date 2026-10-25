@@ -1,0 +1,12 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入云通信处理"]) --> P["处理 ESP 状态机<br/>解析接收的 MQTT 报文"]
+    P --> T{"当前通信阶段"}
+    T -->|TCP 未连| W["等待网络<br/>复位 MQTT"]
+    T -->|MQTT 未连| C["发送 CONNECT<br/>等待 CONNACK"]
+    T -->|未订阅| U["发送 SUBSCRIBE<br/>等待 SUBACK"]
+    T -->|已就绪| H["保活轮询<br/>超时重连"]
+    W --> E(["返回"])
+    C --> E
+    U --> E
+    H --> E

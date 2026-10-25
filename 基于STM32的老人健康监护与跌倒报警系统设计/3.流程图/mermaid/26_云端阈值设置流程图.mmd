@@ -1,0 +1,10 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["收到属性设置消息"]) --> P["校验 id 并提取 params<br/>查找心率和血氧阈值"]
+    P --> V{"找到阈值<br/>参数？"}
+    V -->|否| F["回复 400"]
+    V -->|是| C["按允许范围限幅<br/>更新相应共享阈值"]
+    C --> U["值变化时标记上报<br/>并请求界面刷新"]
+    U --> R["回复 200"]
+    F --> E(["返回"])
+    R --> E

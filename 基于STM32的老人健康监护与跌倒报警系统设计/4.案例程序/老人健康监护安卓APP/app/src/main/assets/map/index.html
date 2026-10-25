@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>老人健康监护定位</title>
+    <link rel="stylesheet" href="./leaflet.css" />
+    <style>
+        html, body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #070809;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif;
+        }
+        #map {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            background: #141720;
+        }
+
+        /* Marker Pin */
+        .pin-container {
+            position: relative;
+            width: 32px;
+            height: 32px;
+        }
+        .pin-wave {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: rgba(10, 132, 255, 0.3);
+            border: 2px solid #0a84ff;
+            animation: wave 2s infinite ease-out;
+        }
+        .pin-center {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #0a84ff;
+            border: 2px solid #ffffff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Fall Alert pin */
+        .pin-alert .pin-wave {
+            background: rgba(255, 59, 48, 0.35);
+            border-color: #ff3b30;
+            animation: alertWave 1s infinite ease-out;
+        }
+        .pin-alert .pin-center {
+            background: #ff3b30;
+        }
+
+        @keyframes wave {
+            0% { transform: scale(0.5); opacity: 1; }
+            100% { transform: scale(1.6); opacity: 0; }
+        }
+        @keyframes alertWave {
+            0% { transform: scale(0.5); opacity: 1; }
+            100% { transform: scale(1.8); opacity: 0; }
+        }
+
+        /* WeChat Mini Program callout bubble style */
+        .leaflet-popup-content-wrapper {
+            background: #f4f4f2 !important;
+            border-radius: 8px !important;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45) !important;
+            padding: 0 !important;
+        }
+        .leaflet-popup-content {
+            margin: 0 !important;
+            padding: 6px 14px !important;
+            line-height: 1.2 !important;
+        }
+        .leaflet-popup-tip {
+            background: #f4f4f2 !important;
+        }
+        .callout-title {
+            color: #111111;
+            font-size: 13px;
+            font-weight: 700;
+            text-align: center;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+
+    <script src="./leaflet.js"></script>
+    <script>
+        console.log("Map HTML script started");
+        var map = null;
+        var marker = null;
+        var currentLat = 39.9042;
+        var currentLon = 116.4074;
+
+        function initMap() {
+            try {
+                if (typeof L === 'undefined') {
+                    console.error("Leaflet is undefined!");
+                    return;
+                }
+
+                map = L.map('map', {
+                    zoomControl: false,
+                    attributionControl: false,
+                    minZoom: 3,
+                    maxZoom: 18
+                }).setView([currentLat, currentLon], 15);
+
+                // AutoNavi (高德地图) GCJ-02 vector tiles
+                var amapLayer = L.tileLayer('https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=7&x={x}&y={y}&z={z}', {
+                    subdomains: ['1', '2', '3', '4'],
+                    maxZoom: 18,
+                    minZoom: 3
+                });
+
+                amapLayer.on('tileload', function() {
+                    console.log("Tile loaded successfully");
+                });
+
+                amapLayer.on('tileerror', function(error) {
+                    console.warn("Tile load error: ", error);
+                });
+
+                amapLayer.addTo(map);
+
+                // Invalidate size after layout renders
+                setTimeout(function() { if (map) map.invalidateSize(true); }, 150);
+                setTimeout(function() { if (map) map.invalidateSize(true); }, 400);
+                setTimeout(function() { if (map) map.invalidateSize(true); }, 1000);
+
+                console.log("Map initialized successfully");
+                updateMarker(currentLat, currentLon, "定位中...", true, false);
+            } catch (err) {
+                console.error("initMap error: " + err);
+            }
+        }
+
+        function updateMarker(lat, lon, title, isValid, isFall) {
+            console.log("updateMarker called: lat=" + lat + ", lon=" + lon + ", title=" + title);
+            currentLat = lat;
+            currentLon = lon;
+
+            if (!map) {
+                return;
+            }
+
+            map.setView([lat, lon], 15);
+
+            if (marker) {
+                map.removeLayer(marker);
+            }
+
+            var pinClass = isFall ? "pin-container pin-alert" : "pin-container";
+            var iconHtml = '<div class="' + pinClass + '"><div class="pin-wave"></div><div class="pin-center"></div></div>';
+            var customIcon = L.divIcon({
+                html: iconHtml,
+                className: '',
+                iconSize: [32, 32],
+                iconAnchor: [16, 16],
+                popupAnchor: [0, -18]
+            });
+
+            marker = L.marker([lat, lon], { icon: customIcon }).addTo(map);
+
+            var popupContent = '<div class="callout-title">' + (title || "当前位置") + '</div>';
+            marker.bindPopup(popupContent, {
+                autoClose: false,
+                closeOnClick: false,
+                closeButton: false
+            }).openPopup();
+
+            setTimeout(function() { if (map) map.invalidateSize(false); }, 100);
+        }
+
+        window.setDeviceLocation = function(lat, lon, title, isValid, isFall) {
+            updateMarker(lat, lon, title, isValid, isFall);
+        };
+
+        window.addEventListener('resize', function() {
+            if (map) map.invalidateSize(true);
+        });
+
+        window.onload = function() {
+            initMap();
+        };
+    </script>
+</body>
+</html>

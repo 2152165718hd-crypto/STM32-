@@ -1,0 +1,8 @@
+{
+  "product_id": "j9W6LuP3qF",
+  "device_name": "1",
+  "token": "version=2018-10-31&res=products%2Fj9W6LuP3qF%2Fdevices%2F1&et=1886076654&method=md5&sign=sr4O4Lp2rGp0G0%2FmLy9tVg%3D%3D",
+  "mqtt_host": "j9W6LuP3qF.mqtts.acc.cmcconenet.cn",
+  "mqtt_port": 1883,
+  "apn": ""
+}

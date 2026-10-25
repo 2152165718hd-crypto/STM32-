@@ -1,0 +1,13 @@
+Release APK install and cold launch: PASS
+Connection configuration import through Android document picker: PASS
+Real OneNET connection test: 35/35 properties, device OFFLINE
+Encrypted profile survives process restart: PASS
+Foreground monitor and notification after HOME: PASS
+Notification Stop action removes service: PASS
+No control POST sent to the real device.
+Final signed APK SHA-256: ca4f4f40b7b9db2d56b8852fb51f090523e2d90f844379889abe8f238840a440
+Same-signature upgrade preserves profile and cache: PASS
+Incremental empty event polling and 1-hour empty history: PASS
+24-hour temperature history: 431 raw records, all pages loaded
+Latest final APK overwrite install and cold start retain imported profile: PASS
+Final APK DEX has no UI test entry; private material scan: PASS

@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-10-07T22:21:57.795729+08:00",
+  "product_id": "j9W6LuP3qF",
+  "device_name": "1",
+  "ini_token_metadata_match": true,
+  "token_signature_valid": true,
+  "token_method": "md5",
+  "token_expiry_beijing": "2029-10-07T22:10:54+08:00",
+  "mqtt_host": "j9W6LuP3qF.mqtts.acc.cmcconenet.cn",
+  "mqtt_port": 1883,
+  "mqtt_host_source": "甲方产品详情页接入域名",
+  "device_key_copied_to_generated_config": false
+}

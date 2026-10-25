@@ -1,0 +1,11 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    I["USART3 中断<br/>有效字节写入环形缓冲"] -.-> B{"主循环<br/>还有字节？"}
+    B -->|否| U["更新定位和链路时效"]
+    U --> E(["返回"])
+    B -->|是| C["取字节并组帧<br/>以 $ 同步、换行结束"]
+    C --> F{"帧完整<br/>且校验通过？"}
+    F -->|否| D["未成帧则继续<br/>坏帧计错并丢弃"]
+    F -->|是| P[["按 NMEA 类型解析"]]
+    D --> B
+    P --> B

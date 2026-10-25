@@ -1,0 +1,8 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["扫描 8 页显存"]) --> D{"内容变化<br/>或需全刷？"}
+    D -->|否，跳过| Q{"扫描结束？"}
+    D -->|是| R["确定区间并设置地址<br/>DMA 搬运、I2C 发送<br/>同步上次显存"]
+    R -->|下一位置| Q
+    Q -->|否| D
+    Q -->|是| E(["清全刷标志并返回"])

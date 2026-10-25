@@ -1,0 +1,9 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["上电开始"]) --> I["时钟、外设与业务初始化<br/>建立菜单并绑定云回调"]
+    I --> C[["云通信处理"]]
+    C --> H[["健康监护处理"]]
+    H --> M[["菜单业务处理"]]
+    M --> K["取出并分发按键事件"]
+    K --> O[["按需刷新 OLED"]]
+    O --> C

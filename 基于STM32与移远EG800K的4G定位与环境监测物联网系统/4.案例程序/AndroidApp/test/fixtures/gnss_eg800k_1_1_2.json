@@ -1,0 +1,108 @@
+{
+  "source": "Real OneNET properties from EG800KCNGCR07A06M04 running STM32 firmware 1.1.2, 2026-10-06",
+  "received_at_ms": 1791269429185,
+  "rows": [
+    {
+      "identifier": "$OneNET_LBS",
+      "value": "[{\"ss\":-67,\"mnc\":1,\"flag\":10,\"mcc\":460,\"networkType\":5,\"lac\":61963,\"cid\":76216453}]",
+      "time": 1791269228767,
+      "data_type": "array"
+    },
+    {
+      "identifier": "$OneNET_LBS_WIFI",
+      "value": "{\"macs\":\"4A:81:D4:87:97:7F,-61|1C:60:DE:4C:B0:4C,-62|9C:7F:81:70:89:7A,-63|CC:29:BD:E1:37:77,-63|54:46:17:9D:9F:7A,-65|2E:70:4F:11:F3:F9,-68\"}",
+      "time": 1791269254727,
+      "data_type": "struct"
+    },
+    {
+      "identifier": "altitude",
+      "value": "129.70",
+      "time": 1791269429185,
+      "data_type": "float"
+    },
+    {
+      "identifier": "csq",
+      "value": "31",
+      "time": 1791269429185,
+      "data_type": "int32"
+    },
+    {
+      "identifier": "gnss_status",
+      "value": "{\"phase\":2,\"satellites_used\":11,\"wifi\":5,\"cn0\":45,\"wifi_wait_s\":133,\"constellations\":3,\"nmea\":4,\"search_s\":0,\"cell\":5,\"hdop\":1.80,\"agnss\":4,\"satellites_visible\":30,\"https\":4}",
+      "time": 1791269429185,
+      "data_type": "struct"
+    },
+    {
+      "identifier": "gnss_valid",
+      "value": "true",
+      "time": 1791269429185,
+      "data_type": "bool"
+    },
+    {
+      "identifier": "humidity",
+      "value": "35.14",
+      "time": 1791269429185,
+      "data_type": "float"
+    },
+    {
+      "identifier": "latitude",
+      "value": "28.1679800",
+      "time": 1791269429185,
+      "data_type": "double"
+    },
+    {
+      "identifier": "location",
+      "value": "{\"valid\":true,\"accuracy_m\":14,\"sequence\":199,\"accuracy_estimated\":true,\"age_s\":0,\"coordinate_system\":\"WGS84\",\"latitude\":28.1679802,\"sampled_at\":\"2026-10-06T06:50:28Z\",\"source\":1,\"max_age_s\":5,\"longitude\":113.6148502}",
+      "time": 1791269429185,
+      "data_type": "struct"
+    },
+    {
+      "identifier": "longitude",
+      "value": "113.6148500",
+      "time": 1791269429185,
+      "data_type": "double"
+    },
+    {
+      "identifier": "mqtt_connected",
+      "value": "true",
+      "time": 1791269429185,
+      "data_type": "bool"
+    },
+    {
+      "identifier": "network_registered",
+      "value": "true",
+      "time": 1791269429185,
+      "data_type": "bool"
+    },
+    {
+      "identifier": "report_interval",
+      "value": "1",
+      "time": 1791269429185,
+      "data_type": "int32"
+    },
+    {
+      "identifier": "sensor_valid",
+      "value": "true",
+      "time": 1791269429185,
+      "data_type": "bool"
+    },
+    {
+      "identifier": "speed",
+      "value": "0.06",
+      "time": 1791269429185,
+      "data_type": "float"
+    },
+    {
+      "identifier": "temperature",
+      "value": "25.46",
+      "time": 1791269429185,
+      "data_type": "float"
+    },
+    {
+      "identifier": "utc_time",
+      "value": "2026-10-06T06:50:28Z",
+      "time": 1791269429185,
+      "data_type": "string"
+    }
+  ]
+}

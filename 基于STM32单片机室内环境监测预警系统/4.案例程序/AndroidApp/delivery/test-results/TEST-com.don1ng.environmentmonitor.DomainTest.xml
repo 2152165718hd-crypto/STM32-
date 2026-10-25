@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.don1ng.environmentmonitor.DomainTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-10-10T09:20:04" hostname="DON1NG" time="0.109">
+  <properties/>
+  <testcase name="cloudStringAndNativeValuesDecodeWithUnitsPreserved" classname="com.don1ng.environmentmonitor.DomainTest" time="0.05"/>
+  <testcase name="faultMasksCoverAllFiveSensorsIncludingMissingReadings" classname="com.don1ng.environmentmonitor.DomainTest" time="0.003"/>
+  <testcase name="eventAndSnapshotRemindersDoNotDuplicateAndOldEventsStayQuiet" classname="com.don1ng.environmentmonitor.DomainTest" time="0.004"/>
+  <testcase name="thresholdsPeriodsBooleansAndEnumsEnforceBoardRules" classname="com.don1ng.environmentmonitor.DomainTest" time="0.01"/>
+  <testcase name="eventPayloadsDecodeIndependentlyOfJsonKeyOrder" classname="com.don1ng.environmentmonitor.DomainTest" time="0.01"/>
+  <testcase name="extremaSamplingPreservesPeaksEndpointsAndNeverFillsMissingValues" classname="com.don1ng.environmentmonitor.DomainTest" time="0.009"/>
+  <testcase name="configurationRequiresNewReadbackAndPersistenceStatus" classname="com.don1ng.environmentmonitor.DomainTest" time="0.0"/>
+  <testcase name="modelMatchesDeliveredSchemaExactly" classname="com.don1ng.environmentmonitor.DomainTest" time="0.006"/>
+  <testcase name="staleOfflineUnknownAndFutureTimesAreDistinct" classname="com.don1ng.environmentmonitor.DomainTest" time="0.001"/>
+  <testcase name="tokenValidationAndBeijingTimeAreExplicit" classname="com.don1ng.environmentmonitor.DomainTest" time="0.012"/>
+  <testcase name="startupBackfillCannotReplayEarlierStagesOfCurrentAlarm" classname="com.don1ng.environmentmonitor.DomainTest" time="0.0"/>
+  <testcase name="malformedUnknownOutOfRangeAndMissingFieldsAreNotInvented" classname="com.don1ng.environmentmonitor.DomainTest" time="0.001"/>
+  <testcase name="olderRecoveryCannotClearReminderForCurrentAlarm" classname="com.don1ng.environmentmonitor.DomainTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

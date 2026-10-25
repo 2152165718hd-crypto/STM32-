@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.don1ng.environmentmonitor.OneNetClientTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-10-10T09:20:04" hostname="DON1NG" time="1.237">
+  <properties/>
+  <testcase name="emptyCloudWindowsAndFinalPagesMayHaveNullLists" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.184"/>
+  <testcase name="deviceOfflineIsNotInferredFromStoredSensorNumbers" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.004"/>
+  <testcase name="missingAckIsUnconfirmedAndNeverAutomaticallyRetried" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.004"/>
+  <testcase name="authenticationErrorsAreClassifiedWithoutExposingAuthorization" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.011"/>
+  <testcase name="paginationCountUsesRawRowsAndCorrectParameters" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.004"/>
+  <testcase name="propertyRequestUsesHttpsContractAndPreservesStringValue" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.003"/>
+  <testcase name="falseMuteResultRemainsFalse" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.003"/>
+  <testcase name="platformSuccessWithDeviceRejectionIsFailure" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.004"/>
+  <testcase name="directSettingsSendNumbersAndBooleansAndRequireDeviceAck" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.004"/>
+  <testcase name="cancellationStopsAnOutstandingRequest" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="1.008"/>
+  <testcase name="asynchronousMuteUsesTraceAndRequiresTrueResult" classname="com.don1ng.environmentmonitor.OneNetClientTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,9 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入界面渲染"]) --> D{"已启动<br/>且需要刷新？"}
+    D -->|否| E(["返回"])
+    D -->|是| C["清除 dirty 标志和软件显存"]
+    C --> R["按导航模式绘制<br/>菜单、数值、页面或覆盖页"]
+    R --> F["覆盖页退出时<br/>补绘此前页面"]
+    F --> U[["OLED 差分更新"]]
+    U --> E

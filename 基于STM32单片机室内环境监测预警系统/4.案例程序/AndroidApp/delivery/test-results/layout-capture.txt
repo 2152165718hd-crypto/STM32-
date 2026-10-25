@@ -1,0 +1,4 @@
+QA emulator: 360x640 dp (720x1280 px, 320 dpi)
+Captured 4 pages at fontScale 1.0 and 1.3, plus scrolled overview and enlarged-font statistics.
+Original size, density and fontScale restored.
+Screenshots use explicitly marked simulated data; visual review is required.

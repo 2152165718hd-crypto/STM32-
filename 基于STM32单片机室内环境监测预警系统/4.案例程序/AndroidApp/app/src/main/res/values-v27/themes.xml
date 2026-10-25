@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.EnvironmentMonitor" parent="Base.EnvironmentMonitor">
+        <item name="android:navigationBarColor">#F5F6F2</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

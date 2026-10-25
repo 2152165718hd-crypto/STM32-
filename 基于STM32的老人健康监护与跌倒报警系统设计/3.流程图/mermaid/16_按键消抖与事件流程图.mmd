@@ -1,0 +1,9 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["TIM3 每 10 ms 中断"]) --> R["逐个读取四键原始状态"]
+    R --> C{"电平改变？"}
+    C -->|是| Z["记录新原始状态<br/>稳定计数清零"]
+    C -->|否| N["稳定 3 次则确认状态<br/>新的按下沿才入队"]
+    N --> E(["下一键或中断返回"])
+    Z --> E
+    N -.-> M["主循环 Key_Scan<br/>取事件，队空返回 NONE"]

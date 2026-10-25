@@ -1,0 +1,9 @@
+%%{init: {"theme":"base","look":"classic","htmlLabels":false,"markdownAutoWrap":false,"themeVariables":{"fontFamily":"Microsoft YaHei, SimSun, Arial","fontSize":"18px","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#222222","lineColor":"#333333","secondaryColor":"#ffffff","tertiaryColor":"#ffffff","edgeLabelBackground":"#ffffff","clusterBkg":"#ffffff","clusterBorder":"#888888"},"flowchart":{"htmlLabels":false,"curve":"linear","nodeSpacing":8,"rankSpacing":16,"padding":4,"wrappingWidth":420}}}%%
+flowchart TB
+    S(["进入健康处理"]) --> G[["解析 GPS 接收数据"]]
+    G --> I["每 20 ms：读取运动数据<br/>更新跌倒状态与步数"]
+    I --> V["每 10 ms：处理心率血氧<br/>更新生理指标报警"]
+    V --> D["同步定位、网络与控制状态<br/>更新报警标志和上报标记"]
+    D --> A["每 50 ms：驱动报警<br/>每 200 ms：请求界面刷新"]
+    A --> C[["处理云端上报"]]
+    C --> E(["返回"])
